@@ -157,27 +157,34 @@ nav.toc a:hover{color:var(--sea)}
 
 <style>
 .kgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px;align-items:center}
-#map{width:100%;height:auto;background:var(--sea2);border-radius:14px}
-#map text{fill:var(--ink);font:600 15px Inter,sans-serif}
-#map .sm{font-weight:400;font-size:12px;fill:var(--mute)}
+#map,#map2{width:100%;height:auto;background:var(--sea2);border-radius:14px}
+#map{margin-bottom:26px}
+#map text,#map2 text{fill:var(--ink);font:600 14px Inter,sans-serif}
+#map .sm,#map2 .sm{font-weight:400;font-size:11.5px;fill:var(--mute)}
+#map .land{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.14em;fill:var(--mute);opacity:.75}
+#map .yr{font:500 11px "IBM Plex Mono",monospace;fill:var(--lion);paint-order:stroke;stroke:var(--sea2);stroke-width:4px;stroke-linejoin:round}
 .pl{list-style:none;padding:0;margin:0}
 .pl li{padding:8px 0;border-bottom:1px solid var(--line)}
 .pl b{color:var(--sea)}
 @media(max-width:860px){.kgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="kaart"><div class="w">
- <h2>Twintig kilometer polderland, twee eeuwen lang</h2>
+ <h2>Van Calais tot de Peel</h2>
+ <p>Vier takken, vier hoeken van Noordwest-Europa: de Hugenoten uit de polders bij Calais, Friese schippers en winkeliers, Limburgse en Duitse ambachtslieden net over de grens, en boeren uit de Peel. Pas in Brabant komen ze bij elkaar.</p>
+ <svg id="map" viewBox="0 0 640 440" role="img" aria-label="Schematische kaart van Noordwest-Europa met de streken waar de voorouders vandaan komen"></svg>
+ <h3 style="margin:0 0 6px">Het hart: twintig kilometer polderland</h3>
  <div class="kgrid">
-  <svg id="map" viewBox="0 0 640 380" role="img" aria-label="Schematische kaart van West-Zeeuws-Vlaanderen met de dorpen van de familie"></svg>
+  <svg id="map2" viewBox="0 0 640 380" role="img" aria-label="Schematische kaart van West-Zeeuws-Vlaanderen met de dorpen van de familie"></svg>
   <ul class="pl">
    <li><b>Groede</b>: geboorteplaats van Magdaleena de Roo (ca. 1805) en Elizabeth Manhave (ca. 1843). Hier stonden al voor 1797 Porreij's in het doopregister.</li>
    <li><b>Schoondijke</b>: het hart van de lijn. Izaak, Pieter, Abraham en Izaak Abraham woonden en stierven hier. Het dorp telde in 1840 zo'n 1.650 inwoners.</li>
    <li><b>Zuidzande</b>: hier werd Abraham in 1870 geboren.</li>
    <li><b>Oostburg</b>: hier werkte mijn opa Izaak Abraham als fotograaf en werd Taco in 1938 geboren.</li>
    <li><b>Daarna</b>: Middelburg (huwelijk 1928), Eindhoven (huwelijk 1966), Geldrop en Oisterwijk.</li>
+   <li><b>En verder</b>: Guemps en Guînes bij Calais, Antwerpen, Blija in Friesland, Thorn en Swalmen in Limburg, Aphoven en Waldfeucht in Duitsland, Gemert en Bakel in de Peel.</li>
   </ul>
  </div>
- <p class="cap" style="color:var(--mute)">De ligging van de dorpen is schematisch, niet op schaal.</p>
+ <p class="cap" style="color:var(--mute)">Beide kaarten zijn schematisch, niet op schaal.</p>
 </div></section>
 
 <style>
@@ -411,7 +418,37 @@ m+=lk.slice(0,1).concat([["Schoondijke","Oostburg"]]).map(([a,b])=>{const A=f(a)
 const Z=f("Zuidzande"),S=f("Schoondijke");m+=`<line x1="${Z[1]}" y1="${Z[2]}" x2="${S[1]}" y2="${S[2]}" stroke="var(--lion)" stroke-width="3" stroke-dasharray="6 5"/>`;
 m+=V.map(v=>{const key=v[3];return`<circle cx="${v[1]}" cy="${v[2]}" r="${key?11:6}" fill="${key?'var(--sea)':'var(--mute)'}" stroke="var(--bg)" stroke-width="3"/><text x="${v[1]}" y="${v[2]+30}" text-anchor="middle">${v[0]}</text>${key?`<text x="${v[1]}" y="${v[2]+47}" text-anchor="middle" class="sm">${key}</text>`:''}`}).join('');
 m+=`<text x="380" y="330" class="sm">→ Middelburg · Eindhoven · Geldrop · Oisterwijk</text>`;
-document.getElementById('map').innerHTML=m;
+document.getElementById('map2').innerHTML=m;
+
+/* Europakaart */
+const W=[
+ ["Guemps en Guînes",78,344,"bij Calais · tot 1685",0,26],
+ ["Cadzand en Groede",228,246,"vanaf 1685",0,26],
+ ["Schoondijke en Oostburg",262,316,"1816–1950",0,26],
+ ["Antwerpen",352,372,"Klumpkens, 1885",0,26],
+ ["Friesland",480,70,"Blija en Reitsum",0,26],
+ ["De Peel",452,196,"Gemert en Bakel",0,26],
+ ["Brabant",386,268,"Eindhoven en Oisterwijk",0,26],
+ ["Midden-Limburg",516,340,"Thorn, Roermond, Swalmen",0,26],
+ ["Duits grensland",600,290,"Aphoven en Waldfeucht",1,-4]];
+const g=n=>W.find(v=>v[0]==n);
+const arr=[["Guemps en Guînes","Cadzand en Groede","1685",.34],["Cadzand en Groede","Schoondijke en Oostburg","",.5],
+ ["Friesland","Schoondijke en Oostburg","1928",.55],["Duits grensland","Midden-Limburg","",.5],
+ ["Midden-Limburg","Brabant","",.5],["De Peel","Brabant","",.5],["Schoondijke en Oostburg","Brabant","1966",.36]];
+let e=`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="var(--lion)"/></marker></defs>`;
+e+=`<path d="M0,0 L280,0 Q320,70 372,104 Q416,130 432,172 Q440,214 404,244 Q360,274 280,286 Q190,296 110,314 Q55,327 0,332 Z" fill="var(--sea)" opacity=".28"/>`;
+e+=`<text x="150" y="100" class="land" style="fill:var(--sea)">NOORDZEE</text>`;
+e+=`<text x="24" y="424" class="land">FRANKRIJK</text><text x="178" y="424" class="land">BELGIË</text><text x="372" y="152" class="land">NEDERLAND</text><text x="628" y="172" class="land" text-anchor="end">DUITSLAND</text>`;
+e+=arr.map(([a,b,y,tt])=>{const A=g(a),B=g(b),dx=B[1]-A[1],dy=B[2]-A[2],L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L,
+ x1=A[1]+ux*13,y1=A[2]+uy*13,x2=B[1]-ux*15,y2=B[2]-uy*15,mx=x1+(x2-x1)*tt,my=y1+(y2-y1)*tt;
+ return`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--lion)" stroke-width="2" stroke-dasharray="5 5" opacity=".75" marker-end="url(#ah)"/>`+
+ (y?`<text x="${mx+7}" y="${my-7}" class="yr">${y}</text>`:'')}).join('');
+e+=W.map(v=>{const en=v[4],an=en?'end':'middle',ox=en?-13:0,dy=v[5];
+ return`<circle cx="${v[1]}" cy="${v[2]}" r="8" fill="var(--sea)" stroke="var(--bg)" stroke-width="3"/>`+
+ `<text x="${v[1]+ox}" y="${v[2]+dy}" text-anchor="${an}">${v[0]}</text>`+
+ `<text x="${v[1]+ox}" y="${v[2]+dy+16}" text-anchor="${an}" class="sm">${v[3]}</text>`}).join('');
+document.getElementById('map').innerHTML=e;
+
 
 /* gallery */
 const st=document.getElementById('strip');const mv=d=>st.scrollBy({left:d*(st.querySelector('figure').offsetWidth+16),behavior:'smooth'});document.getElementById('pv').onclick=()=>mv(-1);document.getElementById('nx').onclick=()=>mv(1);st.addEventListener('keydown',e=>{if(e.key=='ArrowRight')mv(1);if(e.key=='ArrowLeft')mv(-1)});
