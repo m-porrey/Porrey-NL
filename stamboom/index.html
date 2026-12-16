@@ -105,9 +105,9 @@ nav.toc a:hover{color:var(--sea)}
 #fotos h2::before{background:#c49a3e}
 #fotos p{color:#b9c6be}
 .strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 0 16px;margin-top:18px}
-.strip figure{flex:none;margin:0;scroll-snap-align:start;width:min(300px,78vw)}
-.strip img{width:100%;height:340px;object-fit:cover;border-radius:16px;display:block;background:#12241c}
-.strip figcaption{font-size:14px;color:#d8dfd9;margin-top:8px}
+.strip figure{flex:none;margin:0;scroll-snap-align:start;max-width:78vw}
+.strip img{height:340px;width:auto;max-width:78vw;object-fit:contain;border-radius:16px;display:block;background:#12241c}
+.strip figcaption{font-size:14px;color:#d8dfd9;margin-top:8px;max-width:320px}
 .strip figcaption b{display:block;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.12em;color:#c49a3e}
 .snav{display:flex;gap:10px}
 .snav button{width:44px;height:44px;border-radius:50%;border:1px solid #c49a3e;background:transparent;color:#f3f1ea;font-size:18px;cursor:pointer}
