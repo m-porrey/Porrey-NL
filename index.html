@@ -106,6 +106,7 @@ p{margin:0;max-width:65ch}
 
 .fam{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:start}
 .fam-text{display:grid;gap:12px}
+.fam-text .btn{justify-self:start;margin-top:6px}
 .route{list-style:none;margin:0;padding:22px;border-radius:14px;background:var(--soft);display:grid;gap:0;position:relative}
 .route li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;padding-block:9px;position:relative}
 .route li::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--brass);background:var(--soft);margin-top:6px;position:relative;z-index:1}
@@ -317,15 +318,16 @@ a.r-name:hover{color:var(--brass-ink);text-decoration:underline;text-decoration-
       <div class="fam">
         <div class="fam-text">
           <h2 data-i18n="fam.h2">De familie Porrey</h2>
-          <p class="muted" data-i18n="fam.p1">Volgens de familieoverlevering waren onze voorouders hugenoten: Franse protestanten die in de 17e eeuw om hun geloof uit Frankrijk vluchtten en zich in Zeeuws-Vlaanderen vestigden. Mijn vader is geboren in Oostburg, waar nog altijd veel Porreys wonen. In oude akten staat de naam ook als Porreij of Porrij.</p>
+          <p class="muted" data-i18n="fam.p1">Onze stamvader Abraham Porée kwam uit Guemps, een polderdorp bij Calais. In 1681 trouwde hij in de protestantse kerk van Guînes met Esther van Houte uit Offekerque. Toen Lodewijk XIV in 1685 het protestantisme verbood, vluchtte bijna de hele protestantse gemeente uit die streek naar Zeeuws-Vlaanderen. In 1698 liet Abraham in de Franse vluchtelingenkerk van Cadzand een zoon dopen. Zijn nakomelingen bleven generaties lang in de polders rond Cadzand, Schoondijke en Oostburg; mijn vader werd in 1938 in Oostburg geboren. In oude akten staat de naam ook als Porée, Poreij of Porreij.</p>
           <p class="muted" data-i18n="fam.p2">In Bourgondië ligt een berg met onze naam: Le Porrey, met ruim 800 meter de hoogste top van de Mont Beuvray. Daar lag Bibracte, de Gallische stad waar Vercingetorix in 52 v.Chr. het opperbevel kreeg. Of de familienaam er iets mee te maken heeft, weten we (nog) niet.</p>
-          <p class="muted" data-i18n="fam.p3">Ik ben benieuwd hoe het precies zit. Deelt u dezelfde achternaam of heeft u aanvullingen, dan hoor ik het graag.</p>
+          <p class="muted" data-i18n="fam.p3">In de stamboom vindt u de generaties met hun verhalen, foto's en de archiefstukken waarop ze rusten. Deelt u dezelfde achternaam of heeft u aanvullingen, dan hoor ik het graag.</p>
+          <a class="btn" href="/stamboom/" data-i18n="fam.btn">Bekijk de stamboom →</a>
         </div>
         <ol class="route" aria-label="Route van de familie">
-          <li><div data-i18n="r1"><b>Frankrijk</b><span>Hugenoten, 17e eeuw</span></div></li>
-          <li><div data-i18n="r2"><b>Zeeuws-Vlaanderen</b><span>Oostburg en omgeving</span></div></li>
-          <li><div data-i18n="r3"><b>Nederland</b><span>Verspreid over het land</span></div></li>
-          <li><div data-i18n="r4"><b>Stamboom</b><span>In opbouw</span></div></li>
+          <li><div data-i18n="r1"><b>Calais</b><span>Guemps en Guînes, tot 1685</span></div></li>
+          <li><div data-i18n="r2"><b>Cadzand</b><span>Franse vluchtelingenkerk, vanaf 1685</span></div></li>
+          <li><div data-i18n="r3"><b>Schoondijke en Oostburg</b><span>19e en 20e eeuw</span></div></li>
+          <li><div data-i18n="r4"><b>Brabant</b><span>Sinds de jaren zestig</span></div></li>
         </ol>
       </div>
     </article>
@@ -471,13 +473,14 @@ const T = {
     "huis.btn": "Visit the cabin →",
     "fam.chip": "Family",
     "fam.h2": "The Porrey family",
-    "fam.p1": "According to family tradition, our ancestors were Huguenots: French Protestants who fled France for their faith in the 17th century and settled in Zeeuws-Vlaanderen, in the south-west of the Netherlands. My father was born in Oostburg, where many Porreys still live. Old records also spell the name Porreij or Porrij.",
+    "fam.p1": "Our earliest known ancestor, Abraham Porée, came from Guemps, a polder village near Calais. In 1681 he married Esther van Houte from Offekerque in the Protestant church of Guînes. When Louis XIV outlawed Protestantism in 1685, almost the entire Protestant community of the area fled to Zeeuws-Vlaanderen, in the south-west of the Netherlands. In 1698 Abraham had a son baptised in the French refugee church of Cadzand. His descendants stayed in the polders around Cadzand, Schoondijke and Oostburg for generations; my father was born in Oostburg in 1938. In old records the name also appears as Porée, Poreij or Porreij.",
     "fam.p2": "In Burgundy there is a mountain with our name: Le Porrey, at just over 800 metres the highest summit of Mont Beuvray. It was the site of Bibracte, the Gallic town where Vercingetorix was given supreme command in 52 BC. Whether our family name is connected, we don't know (yet).",
-    "fam.p3": "I'm curious to find out more. If you share the surname or have anything to add, I'd love to hear from you.",
-    "r1": "<b>France</b><span>Huguenots, 17th century</span>",
-    "r2": "<b>Zeeuws-Vlaanderen</b><span>Oostburg and surroundings</span>",
-    "r3": "<b>The Netherlands</b><span>Spread across the country</span>",
-    "r4": "<b>Family tree</b><span>Work in progress</span>",
+    "fam.p3": "The family tree shows the generations with their stories, photos and the archive records behind them. If you share the surname or have anything to add, I'd love to hear from you.",
+    "fam.btn": "View the family tree (in Dutch) →",
+    "r1": "<b>Calais</b><span>Guemps and Guînes, until 1685</span>",
+    "r2": "<b>Cadzand</b><span>French refugee church, from 1685</span>",
+    "r3": "<b>Schoondijke and Oostburg</b><span>19th and 20th century</span>",
+    "r4": "<b>Brabant</b><span>Since the 1960s</span>",
     "contact.chip": "Contact",
     "contact.h2": "Get in touch",
     "contact.p": "A question, something to add to the family tree or just a hello? Leave a message and I'll reply as soon as I can.",
@@ -530,13 +533,14 @@ const T = {
     "huis.btn": "Zum Ferienhaus →",
     "fam.chip": "Familie",
     "fam.h2": "Die Familie Porrey",
-    "fam.p1": "Der Familienüberlieferung nach waren unsere Vorfahren Hugenotten: französische Protestanten, die im 17. Jahrhundert wegen ihres Glaubens aus Frankreich flohen und sich in Zeeuws-Vlaanderen im Südwesten der Niederlande niederließen. Mein Vater wurde in Oostburg geboren, wo noch immer viele Porreys leben. In alten Urkunden steht der Name auch als Porreij oder Porrij.",
+    "fam.p1": "Unser Stammvater Abraham Porée stammte aus Guemps, einem Polderdorf bei Calais. 1681 heiratete er in der protestantischen Kirche von Guînes Esther van Houte aus Offekerque. Als Ludwig XIV. 1685 den Protestantismus verbot, floh fast die gesamte protestantische Gemeinde der Gegend nach Zeeuws-Vlaanderen im Südwesten der Niederlande. 1698 ließ Abraham in der französischen Flüchtlingskirche von Cadzand einen Sohn taufen. Seine Nachkommen lebten über Generationen in den Poldern um Cadzand, Schoondijke und Oostburg; mein Vater wurde 1938 in Oostburg geboren. In alten Urkunden steht der Name auch als Porée, Poreij oder Porreij.",
     "fam.p2": "In Burgund gibt es einen Berg mit unserem Namen: Le Porrey, mit gut 800 Metern der höchste Gipfel des Mont Beuvray. Dort lag Bibracte, die gallische Stadt, in der Vercingetorix 52 v. Chr. den Oberbefehl erhielt. Ob unser Familienname damit zusammenhängt, wissen wir (noch) nicht.",
-    "fam.p3": "Ich bin gespannt, mehr darüber herauszufinden. Tragen Sie denselben Nachnamen oder haben Sie Ergänzungen, dann freue ich mich über eine Nachricht.",
-    "r1": "<b>Frankreich</b><span>Hugenotten, 17. Jahrhundert</span>",
-    "r2": "<b>Zeeuws-Vlaanderen</b><span>Oostburg und Umgebung</span>",
-    "r3": "<b>Niederlande</b><span>Über das ganze Land verteilt</span>",
-    "r4": "<b>Stammbaum</b><span>Im Aufbau</span>",
+    "fam.p3": "Im Stammbaum finden Sie die Generationen mit ihren Geschichten, Fotos und den Archivquellen dahinter. Tragen Sie denselben Nachnamen oder haben Sie Ergänzungen, dann freue ich mich über eine Nachricht.",
+    "fam.btn": "Zum Stammbaum (auf Niederländisch) →",
+    "r1": "<b>Calais</b><span>Guemps und Guînes, bis 1685</span>",
+    "r2": "<b>Cadzand</b><span>Französische Flüchtlingskirche, ab 1685</span>",
+    "r3": "<b>Schoondijke und Oostburg</b><span>19. und 20. Jahrhundert</span>",
+    "r4": "<b>Brabant</b><span>Seit den 1960er-Jahren</span>",
     "contact.chip": "Kontakt",
     "contact.h2": "Kontakt aufnehmen",
     "contact.p": "Eine Frage, eine Ergänzung zum Stammbaum oder einfach ein Gruß? Hinterlassen Sie eine Nachricht, ich antworte so bald wie möglich.",
@@ -589,13 +593,14 @@ const T = {
     "huis.btn": "Voir la maison →",
     "fam.chip": "Famille",
     "fam.h2": "La famille Porrey",
-    "fam.p1": "Selon la tradition familiale, nos ancêtres étaient huguenots : des protestants français qui ont fui la France pour leur foi au XVIIe siècle et se sont installés en Flandre zélandaise, au sud-ouest des Pays-Bas. Mon père est né à Oostburg, où vivent encore de nombreux Porrey. Dans les anciens actes, le nom s'écrit aussi Porreij ou Porrij.",
+    "fam.p1": "Notre ancêtre Abraham Porée était originaire de Guemps, un village des polders près de Calais. En 1681, il épousa Esther van Houte, d'Offekerque, au temple de Guînes. Lorsque Louis XIV interdit le protestantisme en 1685, presque toute la communauté protestante de la région s'enfuit en Flandre zélandaise, au sud-ouest des Pays-Bas. En 1698, Abraham fit baptiser un fils à l'église française des réfugiés de Cadzand. Ses descendants restèrent pendant des générations dans les polders autour de Cadzand, Schoondijke et Oostburg ; mon père est né à Oostburg en 1938. Dans les anciens actes, le nom s'écrit aussi Porée, Poreij ou Porreij.",
     "fam.p2": "En Bourgogne se trouve une montagne qui porte notre nom : le Porrey, point culminant du mont Beuvray, à un peu plus de 800 mètres. C'est là que se trouvait Bibracte, la ville gauloise où Vercingétorix reçut le commandement suprême en 52 av. J.-C. Notre nom de famille y est-il lié ? Nous ne le savons pas (encore).",
-    "fam.p3": "J'aimerais en savoir plus. Si vous portez le même nom ou avez des informations à partager, écrivez-moi.",
-    "r1": "<b>France</b><span>Huguenots, XVIIe siècle</span>",
-    "r2": "<b>Flandre zélandaise</b><span>Oostburg et environs</span>",
-    "r3": "<b>Pays-Bas</b><span>Dans tout le pays</span>",
-    "r4": "<b>Arbre généalogique</b><span>En construction</span>",
+    "fam.p3": "L'arbre généalogique présente les générations avec leurs histoires, leurs photos et les archives qui les documentent. Si vous portez le même nom ou avez des informations à partager, écrivez-moi.",
+    "fam.btn": "Voir l'arbre généalogique (en néerlandais) →",
+    "r1": "<b>Calais</b><span>Guemps et Guînes, jusqu'en 1685</span>",
+    "r2": "<b>Cadzand</b><span>Église française des réfugiés, dès 1685</span>",
+    "r3": "<b>Schoondijke et Oostburg</b><span>XIXe et XXe siècles</span>",
+    "r4": "<b>Brabant</b><span>Depuis les années 1960</span>",
     "contact.chip": "Contact",
     "contact.h2": "Me contacter",
     "contact.p": "Une question, un complément à l'arbre généalogique ou simplement un bonjour ? Laissez un message, je réponds dès que possible.",

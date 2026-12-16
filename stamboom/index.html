@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stamboom familie Porrey · porrey.nl</title>
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="canonical" href="https://porrey.nl/stamboom/">
+<meta name="description" content="De familie Porrey (Porreij, Porée): van Hugenoten uit Calais via de polders van Zeeuws-Vlaanderen naar Brabant. Stamboom met verhalen, foto's en archiefbronnen.">
+<meta name="claude:search" content="Een stamboompagina over het geslacht Porrey (in de archieven Porreij) uit West-Zeeuws-Vlaanderen. Een waaierdiagram met acht generaties voorouders waarop u personen aanklikt, een tijdlijn met levenslijnen, een kaart van de dorpen en verhalen per generatie op basis van archiefstukken. Lijkt op een kwartierstaat of genealogie-overzicht.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f3f0,#0d1411);--ink:light-dark(#16201b,#e9ede9);--mute:light-dark(#5d6862,#9aa69f);--sea:light-dark(#1a3a2d,#1d3a2d);--sea2:light-dark(#e4ebe6,#1b2621);--lion:light-dark(#8a6620,#d6af5c);--lion2:light-dark(#f5eedd,#2a2518);--line:light-dark(#dde1db,#25322b);--card:light-dark(#ffffff,#141d19);--brass:light-dark(#c49a3e,#d6af5c)}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",system-ui,sans-serif;font-weight:700;font-stretch:85%;line-height:1.08;margin:0;text-wrap:balance}
+section h2::before{content:"";display:block;width:22px;height:2px;background:var(--brass);margin-bottom:14px}
+section{border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+p{max-width:68ch}
+a{color:var(--sea)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sea);color:#fff;padding:40px 0 28px}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
+.hero{border-radius:0 0 20px 20px}
+.hero h1{font-weight:800;font-stretch:72%;text-transform:uppercase;font-size:clamp(40px,6vw,64px);line-height:.92}
+.kick{font:500 12px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:14px;display:flex;gap:16px;flex-wrap:wrap}.kick a{color:var(--brass);text-decoration:none}
+.hero p{color:#b9c6be;font-size:17px}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px}
+.stats div{font-size:14px;color:#b9c6be}
+.stats b{display:block;color:#c49a3e!important;font:700 34px/1 Archivo,"Arial Narrow",sans-serif;color:#fff}
+#fanbox{background:#fff;border-radius:20px;padding:10px;color:#14212b}
+#fan{width:100%;height:auto;display:block}
+#fan path{cursor:pointer;stroke:#fff;stroke-width:1.5}
+#fan path:hover,#fan path.on{filter:brightness(.88)}
+#fan path:focus{outline:none;stroke:#14212b;stroke-width:3}
+#fan text{pointer-events:none;fill:#16201b;font-family:Archivo,sans-serif}
+#info{min-height:96px;margin-top:8px;padding:12px 14px;border-radius:10px;background:#f1f5f8;font-size:15px}
+#info b{font:600 19px Archivo,"Arial Narrow",sans-serif;display:block}
+#info small{color:#5b6b77}
+.cap{font-size:13px;color:#5b6b77;margin:6px 4px 0}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+ <div class="w">
+  <div>
+   <div class="kick"><a href="https://porrey.nl/#familie">← porrey.nl</a><span>Familie · Stamboom</span></div>
+   <h1>Familie Porrey<span style="color:#c49a3e">.</span></h1>
+   <p style="font-size:20px;color:#f3f1ea;margin:14px 0 0">Van Hugenoten uit Calais, via de polders van Zeeuws-Vlaanderen, naar Brabant.</p>
+   <p>Arbeiders, een naaister, een aardappelhandelaar en een fotograaf. De stamlijn Porrey, in oude akten gespeld als Porreij, is in de archieven terug te volgen tot ongeveer 1815 in Schoondijke. Aan vaderskant komen Friese winkeliers en schippers erbij, aan moederskant Limburgse schrijnwerkers en Brabantse families.</p>
+   <div class="stats">
+    <div><b>8</b>generaties in de waaier</div>
+    <div><b>81</b>voorouders bij naam</div>
+    <div><b>1660</b>oudste stamvader</div>
+   </div>
+  </div>
+  <div id="fanbox">
+   <svg id="fan" viewBox="-770 -770 1540 1160" role="img" aria-label="Waaierdiagram met de voorouders van Marco Porreij"></svg>
+   <div id="info" aria-live="polite"><b>Klik op een naam</b><small>Links in groen de vaderskant (Porreij), rechts in goud de moederskant (Klumpkens). Volle kleur: nagetrokken in de archieven. Lichte kleur: uit eigen familieonderzoek of online stambomen, nog niet bevestigd.</small></div>
+  </div>
+ </div>
+</header>
+
+<style>
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .w{display:flex;gap:22px;overflow-x:auto;padding-block:12px;font-size:15px}
+nav.toc a{flex:none;text-decoration:none;color:var(--ink);font-weight:500}
+nav.toc a:hover{color:var(--sea)}
+@media(max-width:900px){nav.toc{position:static}}
+</style>
+<nav class="toc"><div class="w"><a href="#lijn">De stamlijn</a><a href="#fotos">Foto's</a><a href="#tijd">Levenslijnen</a><a href="#kaart">Waar ze woonden</a><a href="#naam">De naam</a><a href="#boek">Het familieboek</a><a href="#moeder">Moederskant</a><a href="#sporen">Open vragen</a><a href="#bronnen">Bronnen</a></div></nav>
+
+<style>
+.gen{display:grid;grid-template-columns:120px minmax(0,1fr);gap:0 26px;position:relative}
+.gen::before{content:"";position:absolute;left:59px;top:0;bottom:0;width:4px;background:var(--sea)}
+.gen:last-child::before{bottom:auto;height:30px}
+.yr{position:relative;text-align:center;padding-top:10px}
+.yr span{display:inline-block;background:var(--sea);color:#fff;font:700 18px Archivo,"Arial Narrow",sans-serif;padding:6px 10px;border-radius:20px;position:relative}
+.story{padding:6px 0 38px}
+.story h3{font-size:clamp(22px,2.6vw,28px)}
+.meta{color:var(--mute);font-size:15px;margin:4px 0 10px}
+.story p{margin:0 0 10px}
+.quote{border-left:4px solid var(--brass);background:var(--lion2);padding:10px 14px;border-radius:0 8px 8px 0;max-width:68ch;margin:12px 0}
+.tag{display:inline-block;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;border:1px solid var(--line);color:var(--ink);padding:3px 10px;border-radius:999px;margin:0 6px 6px 0;font-weight:500}
+@media(max-width:600px){.gen{grid-template-columns:64px minmax(0,1fr);gap:0 14px}.gen::before{left:30px}.yr span{font-size:14px;padding:5px 6px}}
+</style>
+<section id="lijn"><div class="w">
+ <h2>De stamlijn, van vader op zoon</h2>
+ <p style="margin-bottom:34px">Elke stap hieronder volgt uit een akte van de burgerlijke stand: een geboorte-, huwelijks- of overlijdensakte waarin de ouders bij naam staan. Zo is elke schakel aan de vorige gekoppeld.</p>
+ <div id="gens"></div>
+</div></section>
+
+<style>
+#fotos{background:var(--sea);color:#f3f1ea}
+#fotos h2::before{background:#c49a3e}
+#fotos p{color:#b9c6be}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 0 16px;margin-top:18px}
+.strip figure{flex:none;margin:0;scroll-snap-align:start;width:min(300px,78vw)}
+.strip img{width:100%;height:340px;object-fit:cover;border-radius:16px;display:block;background:#12241c}
+.strip figcaption{font-size:14px;color:#d8dfd9;margin-top:8px}
+.strip figcaption b{display:block;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.12em;color:#c49a3e}
+.snav{display:flex;gap:10px}
+.snav button{width:44px;height:44px;border-radius:50%;border:1px solid #c49a3e;background:transparent;color:#f3f1ea;font-size:18px;cursor:pointer}
+</style>
+<section id="fotos"><div class="w">
+ <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap"><div><h2>Uit het familiealbum</h2><p>Foto's uit het familiealbum, van de trouwdag van mijn opa Izaak Abraham in 1928 tot het biljart in de jaren tachtig.</p></div><div class="snav"><button id="pv" aria-label="Vorige">←</button><button id="nx" aria-label="Volgende">→</button></div></div>
+ <div class="strip" id="strip" tabindex="0">
+  <figure><img src="img/1928-bruiloft.jpg" alt="Izaak Abraham Porreij in 1928" loading="lazy"><figcaption><b>1928</b>Izaak Abraham Porreij, rond zijn trouwdag in Middelburg</figcaption></figure>
+  <figure><img src="img/1939-grietje-taco.jpg" alt="Grietje Roeda met baby Taco" loading="lazy"><figcaption><b>April 1939</b>Grietje met de kleine Taco</figcaption></figure>
+  <figure><img src="img/1940-ike-taco.jpg" alt="Ike Maria en Taco" loading="lazy"><figcaption><b>Voorjaar 1940</b>Ike Maria en Taco</figcaption></figure>
+  <figure><img src="img/1941-taco-ike.jpg" alt="Taco en Ike in de tobbe" loading="lazy"><figcaption><b>26 juni 1941</b>Taco en Ike in de tobbe</figcaption></figure>
+  <figure><img src="img/1943-ike-taco.jpg" alt="Ike Maria en Taco in matrozenpakje" loading="lazy"><figcaption><b>1943</b>Ike Maria en Taco in matrozenpakje, een jaar voor de brand</figcaption></figure>
+  <figure><img src="img/1946-vlaardingen.jpg" alt="Taco in Vlaardingen" loading="lazy"><figcaption><b>Mei 1946</b>Taco in Vlaardingen, waar het gezin na de oorlog woonde</figcaption></figure>
+  <figure><img src="img/1951-taco-moeder.jpg" alt="Taco met zijn moeder" loading="lazy"><figcaption><b>September 1951</b>Taco met zijn moeder Grietje</figcaption></figure>
+  <figure><img src="img/1958-taco-militair.jpg" alt="Taco in uniform" loading="lazy"><figcaption><b>Augustus 1958</b>Taco in militaire dienst</figcaption></figure>
+  <figure><img src="img/1960-iap.jpg" alt="Izaak Abraham Porrey" loading="lazy"><figcaption><b>Jaren zestig</b>Izaak Abraham Porrey</figcaption></figure>
+  <figure><img src="img/1986-iap-biljart.jpg" alt="Izaak Abraham aan het biljart" loading="lazy"><figcaption><b>Ca. 1986</b>Izaak Abraham aan het biljart, kort voor zijn overlijden</figcaption></figure>
+ </div>
+</div></section>
+
+<style>
+#tijd{background:var(--card)}
+.tl{position:relative;margin-top:20px}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-left:190px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.row{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;height:34px}
+.row .nm{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:10px}
+.track{position:relative;height:100%}
+.bar{position:absolute;top:9px;height:16px;border-radius:8px;background:var(--sea)}
+.bar.p{background:var(--brass)}
+.bar.open{background:linear-gradient(90deg,var(--sea),transparent)}
+.ev{position:absolute;top:0;bottom:0;border-left:2px dashed var(--mute);opacity:.55}
+.evl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:22px;font-size:15px}
+.evl b{display:block;font:700 20px Archivo,"Arial Narrow",sans-serif;color:var(--lion)}
+@media(max-width:600px){.row,.axis{grid-template-columns:110px minmax(0,1fr)}.axis{margin-left:110px}.row .nm{font-size:12px}}
+</style>
+<section id="tijd"><div class="w">
+ <h2>Levenslijnen naast de grote gebeurtenissen</h2>
+ <p>Groen zijn de Porreij-mannen, goud hun vrouwen. De stippellijnen markeren gebeurtenissen die hun leven raakten.</p>
+ <div class="scroll"><div class="tl" id="tl" style="min-width:560px"></div></div>
+ <div class="evl">
+  <div><b>1845</b>De aardappelziekte bereikt Nederland. In september krijgen Izaak en Magdaleena een dochter, Sara. Ze leeft twee weken.</div>
+  <div><b>1879</b>Pieter sterft op zijn 38e. Zijn weduwe Elizabeth blijft met jonge kinderen achter en wordt 90.</div>
+  <div><b>1928</b>Izaak Abraham, fotograaf, trouwt in Middelburg met de Friese Grietje Roeda.</div>
+  <div><b>Aug–okt 1944</b>Op 22 augustus brandt het huis met de fotozaak in Oostburg af; de zevenjarige Ike Maria komt om. In oktober wordt Oostburg in de Slag om de Schelde bijna helemaal verwoest.</div>
+ </div>
+</div></section>
+
+<style>
+.kgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px;align-items:center}
+#map{width:100%;height:auto;background:var(--sea2);border-radius:14px}
+#map text{fill:var(--ink);font:600 15px Inter,sans-serif}
+#map .sm{font-weight:400;font-size:12px;fill:var(--mute)}
+.pl{list-style:none;padding:0;margin:0}
+.pl li{padding:8px 0;border-bottom:1px solid var(--line)}
+.pl b{color:var(--sea)}
+@media(max-width:860px){.kgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="kaart"><div class="w">
+ <h2>Twintig kilometer polderland, twee eeuwen lang</h2>
+ <div class="kgrid">
+  <svg id="map" viewBox="0 0 640 380" role="img" aria-label="Schematische kaart van West-Zeeuws-Vlaanderen met de dorpen van de familie"></svg>
+  <ul class="pl">
+   <li><b>Groede</b>: geboorteplaats van Magdaleena de Roo (ca. 1805) en Elizabeth Manhave (ca. 1843). Hier stonden al voor 1797 Porreij's in het doopregister.</li>
+   <li><b>Schoondijke</b>: het hart van de lijn. Izaak, Pieter, Abraham en Izaak Abraham woonden en stierven hier. Het dorp telde in 1840 zo'n 1.650 inwoners.</li>
+   <li><b>Zuidzande</b>: hier werd Abraham in 1870 geboren.</li>
+   <li><b>Oostburg</b>: hier werkte mijn opa Izaak Abraham als fotograaf en werd Taco in 1938 geboren.</li>
+   <li><b>Daarna</b>: Middelburg (huwelijk 1928), Eindhoven (huwelijk 1966), Geldrop en Oisterwijk.</li>
+  </ul>
+ </div>
+ <p class="cap" style="color:var(--mute)">De ligging van de dorpen is schematisch, niet op schaal.</p>
+</div></section>
+
+<style>
+#naam{background:var(--sea);color:#fff}
+#naam .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+#naam p{color:#b9c6be}
+#naam h2::before{background:#c49a3e}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.chips span{border:1.5px solid #c49a3e;border-radius:20px;padding:4px 14px;font:600 18px Archivo,"Arial Narrow",sans-serif}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-weight:600}
+.chain span{background:#fff;color:var(--sea);padding:6px 12px;border-radius:8px}
+.chain i{font-style:normal;color:#c49a3e}
+</style>
+<section id="naam"><div class="w two">
+ <div>
+  <h2>Eén naam, veel spellingen</h2>
+  <p>In de archieven duikt de familienaam in allerlei vormen op. De ambtenaar schreef wat hij hoorde. In 1879 tekende overgrootvader Izaak zelf nog anders dan de klerk had genoteerd.</p>
+  <div class="chips"><span>Poreij</span><span>Porrij</span><span>Porreij</span><span>Poreeij</span><span>Poraij</span><span>Porée</span><span style="background:#fff;color:var(--sea)">Porrey</span></div><p style="margin-top:10px">Zelf schrijft de familie de naam vandaag als <b>Porrey</b>. Die spelling staat al in een akte uit 1944: de overlijdensakte van Ike Maria noemt haar vader "Porrey, Izaäk Abraham, fotograaf". In deze stamboom staat Porreij waar het om oude akten gaat.</p>
+  <p style="margin-top:16px">De naam is sterk verbonden met West-Zeeuws-Vlaanderen: Cadzand, Retranchement, Groede, Breskens en Schoondijke. In het protestantse (Nederduits Gereformeerde) doopregister van Groede staat al in de tweede helft van de 18e eeuw een Isaac Poreij.</p><h3 style="margin-top:22px;font-size:26px">Hugenoten uit de streek van Calais</h3><p>Het familieboek van tante Bet (zie verderop) laat de stamboom beginnen bij Abraham Porée, geboren rond 1660 in Guemps bij Calais. Hij trouwde in 1681 met Ester van Houtte uit Offekerque. De archieven bevestigen dat: op 17 januari 1698 doopt de <b>Waalse</b> (Franstalige) kerk van Cadzand David Poree, zoon van Abraham Poree en Esther van Houtte. Het echtpaar hoorde dus bij de Franse vluchtelingengemeente in Cadzand.</p><p>Het Calaisis, het land rond Calais, was in de 17e eeuw een van de meest protestantse streken van Noord-Frankrijk. In Guemps was rond een derde van de landbouwgrond in protestantse handen. De protestanten kerkten in Guînes. Toen die tempel in juni 1685 werd gesloten en Lodewijk XIV in oktober het Edict van Nantes herriep, trok bijna de hele gemeente met dominee Pierre Trouillard naar Groede en Cadzand. Daar hielpen families als Van Houte mee om een kerk te herbouwen.</p>
+ </div>
+ <div>
+  <h2>Waarom mijn vader Taco heette</h2>
+  <p>Taco is de vernederlandste vorm van de Friese naam Taeke. Zijn opa, de vader van oma Grietje, was <b>Taeke Roeda</b>, winkelier, geboren in Blija in Friesland. Zijn moeder heette Jitske <i>Taekes</i> Rooda, 'dochter van Taeke': haar vader was Taeke Johannes Rooda. Jitske stierf in juni 1873, toen haar zoontje Taeke dertien maanden oud was. Zijn vader Frans, een beurtschipper, hertrouwde een jaar later. De naam gaat minstens vier generaties terug:</p>
+  <div class="chain"><span>Taeke Johannes Rooda</span><i>→</i><span>Jitske Taekes Rooda</span><i>→</i><span>Taeke Roeda</span><i>→</i><span>Taco Porrey</span></div>
+  <p style="margin-top:16px">Aan Zeeuwse kant ziet u hetzelfde patroon. De voornamen Izaak, Pieter en Abraham wisselen elkaar af, omdat kinderen naar hun grootouders werden vernoemd: Izaak → Pieter → Abraham → Izaak Abraham.</p>
+ </div>
+</div></section>
+
+<style>
+#boek .steps{display:grid;gap:10px;margin-top:16px;max-width:820px}
+#boek .st{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:start;border-left:4px solid var(--sea);padding:6px 0 6px 14px}
+#boek .st.gap{border-left:4px dashed var(--lion)}
+#boek .st b{font:700 19px Archivo,"Arial Narrow",sans-serif;color:var(--sea)}
+#boek .ok{font-size:13px;color:var(--mute)}
+</style>
+<section id="boek"><div class="w">
+ <h2>Het familieboek van tante Bet</h2>
+ <p><i>Van Geslacht tot Geslacht</i> (Uitgeverij Pieters, Groede; 2e druk 1979) is geschreven door Elisabeth Ergo-Porrey: Bet, de jongere zus van mijn opa Izaak Abraham. Ze werd op 25 april 1909 in Schoondijke geboren, trouwde in 1933 in Wachtebeke met de Belg Alfons Ergo en woonde daarna in Vlaanderen. Het boek is een levensverhaal in de vorm van een dagboek, met achterin een stamboom en familiefoto's: haar moeder Maria Sara met de drie maanden oude Bet, de kinderen Izaäk, Pieter en Elisabeth, de bruiloft van Izaäk en Grietje in 1928, en vader en moeder Porrey met twee kleinzoons.</p>
+ <p>Volgens het boek liep de lijn uit Frankrijk zo:</p>
+ <div class="steps">
+  <div class="st"><b>vóór 1636</b><div>Abraham Porée, protestant in het Calaisis, getrouwd met Anna Dericqson.<div class="ok">Volgens online stamboomonderzoek (ancestors.nl); nog niet in Franse bronnen gezien.</div></div></div>
+  <div class="st"><b>ca. 1660</b><div>Zijn zoon Abraham wordt geboren in Guemps, een polderdorp tussen Calais en Gravelines. Op 30 november 1681 trouwt hij in Guînes, waar de protestantse tempel van de streek stond, met Esther van Houte, geboren rond 1662 in Offekerque als dochter van Isaac van Houte en Elizabeth de Roide. Na de sluiting van de tempel in 1685 trekt het gezin naar Cadzand. Daar laat Abraham zijn kinderen dopen in de Waalse kerk: onder anderen Marie (1688), Isaac (1691) en David (1698). Abraham overlijdt in oktober 1703.<div class="ok">De doop van David in 1698 is bevestigd in het archief; de rest volgens het familieboek en ancestors.nl.</div></div></div>
+  <div class="st"><b>1691</b><div>Isaac Porée, gedoopt in Cadzand, trouwt op 15 maart 1727 met Marie Madeleine de Hullu, geboren in 1707 in Santes bij Lille. Hij overlijdt in 1747 in Retranchement.<div class="ok">Volgens het familieboek en ancestors.nl; een Isaac Poreij is in 1716 en 1720 doopgetuige in Cadzand.</div></div></div>
+  <div class="st"><b>1737</b><div>David Porreij, gedoopt in Retranchement, overleden 1783 in Cadzand; getrouwd met Magdalena Slok (Stokx) uit Schoondijke.<div class="ok">Als ouders genoemd in de overlijdensakte van zijn zoon (1853).</div></div></div>
+  <div class="st"><b>1771</b><div>Izaak Porreij, schoenmaker en later schipper, getrouwd met Janna de Koene uit Breskens; overleden 1853 in Retranchement.<div class="ok">Bevestigd door zijn overlijdensakte.</div></div></div>
+  <div class="st gap"><b>?</b><div>Hoe deze familie aansluit op Izaak (ca. 1816), de vader van Pieter, is nog niet bewezen.<div class="ok">Het familieboek noemt als ouders van Pieter een Pieter Abraham Porrey en Katarina Verbrugge, maar Pieters geboorte- en huwelijksakte noemen Isaac Poreij en Magdaleena de Roo. De akten gaan hier voor. Izaak (ca. 1816) staat niet tussen de bekende kinderen van Izaak (1771) en Janna de Koene, dus hij stamt waarschijnlijk uit een van de andere takken van dezelfde familie.</div></div></div>
+ </div>
+ <p style="margin-top:16px">Over de moederskant van Izaak Abraham vertelt het boek over de Risseeuws (oorspronkelijk Rousseau) en de familie Fokké-de Goede, die hotel-restaurant De Eenhoorn aan de markt van Oostburg had. Dat hotel ging in de oorlog verloren.</p>
+</div></section>
+
+<style>
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.mc b{display:block;color:var(--lion)!important;font:700 22px Archivo,"Arial Narrow",sans-serif;color:var(--lion);margin-bottom:4px}
+</style>
+<section id="moeder"><div class="w">
+ <h2>Moederskant: van de Maas naar de Peel</h2>
+ <p>De Klumpkens kwamen uit Maasniel en Roermond, de Meijers uit Thorn en Echt, en de Meulders uit Gemert. Deze kant is nu in de akten nagetrokken tot de mensen die rond 1780 geboren zijn, met de huwelijksakte van 1817 als oudste stuk. Wat daarvoor ligt, komt nog uit eigen familieonderzoek.</p>
+ <div class="mg">
+  <div class="mc"><b>Schrijnwerkers, met een omweg via Antwerpen</b>Johannes Hubertus Klumpkens, geboren in 1858 in Roermond, was schrijnwerker. Rond 1885 woonde het gezin even in Antwerpen: daar werd op 12 oktober zijn zoon Petrus geboren, mijn overgrootvader. Een paar jaar later zaten ze weer in Roermond. Ook Petrus werd schrijnwerker en later winkelier in Echt.</div>
+  <div class="mc"><b>Opa Huub, halfwees op zijn vijfde</b>Huub heette voluit Martinus Josephus Hubertus en werd op 31 maart 1911 in Echt geboren. Zijn moeder Maria Meijers overleed op 5 oktober 1916 in Annadaal (Echt), op haar 27e. In 1918 hertrouwde zijn vader met Maria Koert, een boerendochter uit Dalen in Drenthe. Huub groeide dus vanaf zijn zevende op met een stiefmoeder.</div>
+  <div class="mc"><b>Oma Christina en de Meulders</b>Christina Egidia Meulders werd in 1917 in Horst geboren. Haar ouders trouwden in 1906 in Gemert en erkenden toen een dochter die in 1900 in Utrecht was geboren: oma's oudste zus Antonia Wilhelmina. Het gezin streek neer in Beek en Donk. Daar trouwde Christina op 10 september 1940 met Huub, vier maanden na de Duitse inval.</div>
+  <div class="mc"><b>Een huwelijk in het Frans</b>Op 25 april 1817 trouwt in Maasniel dienstknecht Theodorus Klumpkens, geboren in 1782 in Swalmen, met Margaretha Cox. In de akte staan ze als <i>Theodore</i> en <i>Marguerite</i>, met hun ouders Bartholomi Clumpkens en Helene Gubbels, en Jean Cox en Marie Lowis. De bruidegom was 34, de bruid 29. Later werkte Theodorus als akkerman. Hij overleefde zijn vrouw maar tien maanden.</div>
+  <div class="mc"><b>Een wever en een dienstmeid</b>Hun zoon Joannes Jacobus was katoenwever. In 1849 trouwde hij in Roermond met dienstmaagd Margaretha Dijls, die zeven jaar ouder was. Zij had haar vader verloren toen ze twaalf was. Haar moeder Odilia Evers kwam uit Sint Odiliënberg.</div>
+  <div class="mc"><b>Over de grens</b>Mechtildis Laarmans, de grootmoeder van opa Huub, had een Duitse moeder: Anna Margaretha Bischofs, geboren rond 1823 in Waldfeucht, net over de grens bij Roermond. Haar vader Johannes Laarmans kwam uit Gemert, hetzelfde Brabantse dorp waar later de Meulders vandaan kwamen.</div>
+ </div>
+</div></section>
+
+<style>
+#sporen{background:var(--card)}
+.todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.todo div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}
+.todo b{display:block;color:var(--sea);margin-bottom:4px}
+</style>
+<section id="sporen"><div class="w">
+ <h2>Open vragen</h2>
+ <p>Deze stamboom is nog niet af. Weet u meer over een van deze vragen, of herkent u iemand op de foto's? Ik hoor het graag via het <a href="https://porrey.nl/#contact">contactformulier op porrey.nl</a>.</p>
+ <div class="todo" style="margin-top:16px">
+  <div><b>De schakel naar de Hugenoten</b>Wie waren de ouders van Izaak Porreij, geboren rond 1816 en arbeider in Schoondijke? Als zijn doop of huwelijk gevonden wordt, sluit de lijn mogelijk aan op Izaak Porreij (1771) en Janna de Koene, en zo op Abraham Porée uit de streek van Calais.</div>
+  <div><b>Foto's van een fotograaf</b>Izaak Abraham Porreij was van eind jaren twintig tot zeker 1949 fotograaf in Oostburg. Zijn werk kan nog in familie-albums of in de beeldbank van het Zeeuws Archief zitten.</div>
+  <div><b>Wanneer stierf Izaak Abraham?</b>Hij overleed rond 1987 in Schoondijke. Een rouwadvertentie of bidprentje zou de precieze datum geven.</div>
+  <div><b>Friesland vóór 1800</b>De Friese voorouders zijn in akten nagetrokken tot de ouders van Frans Jans Roeda en Jitske Taekes Rooda. De generaties daarvoor, terug tot Taeke Alberts Roorda (1745), komen uit online stambomen.</div>
+  <div><b>Limburg vóór 1780</b>De ouders van Theodorus Klumpkens en Margaretha Cox staan bij naam in hun huwelijksakte van 1817. Hun data, en de takken De Groot en Dijls daarvóór, zijn nog niet bevestigd in de doopboeken van Swalmen en Maasniel.</div>
+ </div>
+</div></section>
+
+<style>
+#bronnen ol{font-size:14px;padding-left:20px}
+#bronnen li{margin-bottom:6px}
+</style>
+<section id="bronnen"><div class="w">
+ <h2>Bronnen</h2>
+ <p class="cap" style="color:var(--mute)">Akten van het Zeeuws Archief, Tresoar, Historisch Centrum Limburg, BHIC en het Rijksarchief België, geraadpleegd via Open Archieven. Het overlijden van Izaak Abraham rond 1987, de jongste generaties en de oudste delen van de moederskant komen uit eigen familieonderzoek.</p>
+ <ol id="src"></ol>
+</div></section>
+
+<script>
+{
+const P={
+1:["Marco Porrey","° 1971 Geldrop","",0],
+2:["Taco Porrey","° 31-12-1938 Oostburg · † 13-02-2012 Oisterwijk","Trouwde in december 1966 in Eindhoven.",0],
+3:["Margriet Klumpkens","","Voluit Margaretha Francisca Maria. Trouwde in december 1966 in Eindhoven met Taco Porrey.",0],
+4:["Izaak Abraham Porreij","° 28-06-1902 Schoondijke · † ca. 1987 Schoondijke","Fotograaf in Oostburg. Trouwde op 11-04-1928 in Middelburg. In 1949 nog fotograaf in Oostburg. Gescheiden bij vonnis van 20-07-1949; op zijn verzoek op 26-08-1949 in Middelburg ingeschreven (akte 120). Overlijden volgens opgave van de familie.",1],
+5:["Grietje Roeda","° 27-06-1905 Ferwerderadeel (Hogebeintum), Friesland","Dochter van een winkelier in Middelburg.",1],
+6:["Huub Klumpkens","° 31-03-1911 Echt · † 07-03-1983","Voluit Martinus Josephus Hubertus. Trouwde op 10-09-1940 in Beek en Donk met Christina Meulders. (In eerder familieonderzoek stond 1912.)",1],
+7:["Christina Meulders","° 05-03-1917 Horst · † 22-04-2015","Voluit Christina Egidia.",1],
+8:["Abraham Porreij","° 16-08-1870 Zuidzande · † 04-04-1950 Schoondijke","Koopman (1901), landbouwer (1928), aardappelhandelaar (1943).",1],
+9:["Maria Sara Overtveld","° 18-07-1879 Schoondijke · † 18-12-1943 Schoondijke","Naaister.",1],
+10:["Taeke Roeda","° 22-04-1872 Blija · † 17-03-1950 Middelburg","Koopman bij zijn huwelijk (Ferwerderadeel, 01-11-1898), later winkelier in Middelburg. Verloor zijn moeder toen hij 13 maanden oud was.",1],
+11:["IJtje (Ytje) Dijkstra","° ca. 1870 Reitsum · † 27-02-1956 Middelburg","",1],
+12:["Petrus Klumpkens","° 12-10-1885 Antwerpen · † 02-04-1965 Eindhoven","Schrijnwerker, later winkelier in Echt. Trouwde 18-04-1910 in Thorn; hertrouwde 22-05-1918 in Echt met Maria Koert.",1],
+13:["Maria Chr. Marg. Meijers","° 26-04-1889 Echt · † 05-10-1916 Echt","Overleed in Annadaal (Echt), 27 jaar oud.",1],
+14:["Antonius Meulders","° 09-03-1880 Gemert · † 04-10-1947 Beek en Donk","Trouwde 10-01-1906 in Gemert.",1],
+15:["Arnoldina van de Meulenhof","° 24-07-1878 Gemert · † 01-01-1958 Beek en Donk","",1],
+16:["Pieter Porreij","° 20-11-1841 Schoondijke · † 05-05-1879 Schoondijke","Landmansknecht (1869), later werkman. Trouwde 21-04-1869 in Groede. Overleed op zijn 37e.",1],
+17:["Elizabeth Manhave","° 12-04-1837 Groede (?) · † 11-12-1933 Schoondijke","Dienstmeid bij haar huwelijk, later werkvrouw. De akten van 1869 en 1933 geven een leeftijd die op ca. 1843 wijst; het familieboek en een geboorteakte van 1837 wijzen op 1837.",1],
+18:["Izaak Abraham Overtveld","1857 – 1909 (familieboek)","Schilder.",1],
+19:["Jozina Janneke Risseeuw","1858 – nov. 1908 (familieboek)","Naaister. Kleindochter van de familie Fokké-de Goede van hotel De Eenhoorn aan de markt in Oostburg.",1],
+20:["Frans Jans Roeda","° ca. 1834 Blija","Beurtschipper (1862), later koopman. Hertrouwde in 1874 met Woutertje Cornelis Kool.",1],
+21:["Jitske Taekes Rooda","° ca. 1836 Bornwird · † 09-06-1873 Ferwerderadeel","Trouwde op 29-05-1862 met Frans Jans Roeda. In haar akten heet ze Rooda; in stambomen ook Roorda.",1],
+22:["Egbert Jacobs Dijkstra","","Friesland.",1],
+23:["Pietje Abeles Hofman","","Friesland.",1],
+24:["Johannes H. Klumpkens","° 09-11-1858 Roermond · † 1912 (eigen stamboom)","Schrijnwerker. Woonde rond 1885 in Antwerpen, daarna weer in Roermond.",1],
+25:["Mechtildis Laarmans","° 1857 · † 02-03-1928 Eindhoven","Voluit Mechtildis Paulina Hubertina.",1],
+26:["Martin Meijers","1857 – 1906","Woonde in Thorn, later in Echt.",1],
+27:["Christina B. Stroekx","1840 – 1908","Voluit Christina Bernardina.",1],
+28:["Martinus Meulders","° 1840","",1],
+29:["Francina Daniëls","° 1842","",1],
+30:["Godefridus van de Meulenhof","° 1835","",1],
+31:["Antonia Martens","° 1835","",1],
+32:["Izaak Porreij","° ca. 1815/16","Arbeider in Schoondijke. Tekende in 1879 als 'Isaac Poreeij'. Zijn ouders zijn nog niet gevonden.",1],
+33:["Magdaleena de Roo","° ca. 1805 Groede · † 20-06-1850 Schoondijke","Arbeidster. Ongeveer tien jaar ouder dan haar man.",1],
+34:["Abraham Manhave","","",1],
+35:["Adriana Moerdijk","","",1],
+36:["Thomas Boschel Overtveld","° 1812 (familieboek)","",0],38:["Abraham Jacobus Risseeuw","° ca. 1824 (familieboek)","Trouwde 07-03-1850.",0],39:["Maria Fokké-de Goede","° 1830 (familieboek)","Familie van hotel De Eenhoorn, Oostburg.",0],
+40:["Jan Dirks Roeda","","",1],41:["Hendrikje Fransen Dijkstra","","",1],42:["Taeke Johannes Rooda","","In Jitskes overlijdensakte ‘Taeke Jans Rooda’.",1],43:["Grietje Jans Reitsma","","",1],
+80:["Dirk Foppes Roeda","1758 – 1825","Landbouwer in Wanswerd. Uit online stamboom, niet nagetrokken.",0],81:["Meiltje Jans","1764 – 1827","Uit online stamboom, niet nagetrokken.",0],82:["Frans Hendriks van Dijk","† 1806","Uit online stamboom, niet nagetrokken.",0],83:["Lieutske Johannes","1770 – 1842","Uit online stamboom, niet nagetrokken.",0],84:["Johannes Taekes Roorda","1775 – 1848","Uit online stamboom, niet nagetrokken.",0],85:["Jetske Jans","ca. 1781 – 1808","Uit online stamboom, niet nagetrokken.",0],
+168:["Taeke Alberts Roorda","1745 – 1825","Berlikum/Hallum. Uit online stamboom, niet nagetrokken.",0],169:["Dieuwke Johannes","1743 – 1820","Uit online stamboom, niet nagetrokken.",0],
+48:["Joannes Jacobus Hubertus Klumpkens","° 07-09-1823 Maasniel · † 22-11-1889 Roermond","Katoenwever. Trouwde op 23-10-1849 in Roermond.",1],49:["Margaretha Dijls","° 22-08-1816 Maasniel · † 21-11-1894 Roermond","Dienstmaagd bij haar huwelijk; zeven jaar ouder dan haar man. Verloor haar vader toen ze twaalf was.",1],
+50:["Johannes Laarmans","° ca. 1823 Gemert · † 11-02-1879 Roermond","",1],51:["Anna Margaretha Bischofs","° ca. 1823 Waldfeucht (Duitsland) · † 17-03-1893 Roermond","",1],
+52:["Peter Meijers","","",0],53:["Maria Cath. Tillmans","","",0],
+54:["Pieter Mathias Stroekx","","",0],55:["Anna Maria van Vlorop","","",0],
+56:["Antonius Meulders","","",0],57:["Maria van der Bijl","","",0],
+58:["Martinus Daniëls","","",0],59:["Mechelina Hendriks","","",0],
+66:["Jacob de Roo","† Nieuwvliet","",1],67:["Magdaleena Raamsdonk","† Nieuwvliet","",1],
+96:["Theodorus Klumpkens","° 16-07-1782 Swalmen · † 17-08-1863 Roermond","Dienstknecht (1817), later akkerman. Trouwde op 25-04-1817 in Maasniel; de akte noemt hem Theodore.",1],97:["Margaretha Cox","° 16-03-1788 Maasniel · † 16-10-1862 Roermond","In de huwelijksakte Marguerite.",1],
+98:["Joseph Dijls","° ca. 1783 · † 05-01-1829 Maasniel","",1],99:["Odilia Evers","° ca. 1789 Sint Odiliënberg · † 12-02-1862 Maasniel","",1],
+100:["Antonius Laarmans","1777 – 1835","Als vader genoemd in de overlijdensakte van zijn zoon (1879).",1],101:["Aldegonda de Groot","1783 – 1850","",1],
+102:["Willem Bischofs","","",1],103:["Maria Agnes Tholen","","",1],
+192:["Bartholomeus Clumpkens","1745 – 1795 (eigen stamboom)","In de akte van 1817 Bartholomi; in eerder familieonderzoek Apollonus B.",1],193:["Helena Gubbels","1747 – 1795 (eigen stamboom)","",1],
+194:["Jean Cox","1741 – 1816 (eigen stamboom)","",1],195:["Marie Lowis","1744 – 1810 (eigen stamboom)","",1],
+196:["Georgius Dijls","1742 – 1794","",0],197:["Margaritha Diels van Herten","1747 – 1815","",0],
+198:["Johannus Evers","","",1],200:["Laermans (onbekend)","","",0],
+202:["Johannes Janse de Groot","1739 – 1807","",0],203:["Petronella van Zelandt","1748 – 1820","",0]};
+
+/* fan chart */
+const R=[60,140,215,330,445,555,660,760],FS=[0,17,15,14,12,11,10,8.5];
+const svg=document.getElementById('fan'),ns='http://www.w3.org/2000/svg';
+const rad=a=>(a-90)*Math.PI/180,pt=(r,a)=>[r*Math.cos(rad(a)),r*Math.sin(rad(a))];
+const arc=(r0,r1,a0,a1)=>{const[x0,y0]=pt(r1,a0),[x1,y1]=pt(r1,a1),[x2,y2]=pt(r0,a1),[x3,y3]=pt(r0,a0),l=a1-a0>180?1:0;return`M${x0},${y0}A${r1},${r1} 0 ${l} 1 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${l} 0 ${x3},${y3}Z`};
+const col=(k,g,v)=>{const pat=k<3*2**(g-1);if(pat)return v?`hsl(152 ${34-g*2}% ${30+g*6}%)`:`hsl(150 18% 86%)`;return v?`hsl(40 ${55-g*2}% ${52+g*4}%)`:`hsl(42 40% 88%)`};
+let h='';
+h+=`<circle r="${R[0]}" fill="#14212b" data-k="1" style="cursor:pointer"/><text text-anchor="middle" y="-4" style="fill:#fff;font-weight:600;font-size:17px">Marco</text><text text-anchor="middle" y="16" style="fill:#c9d6df;font-size:13px">1971</text>`;
+for(let g=1;g<=7;g++){const n=2**g,sp=240/n;for(let i=0;i<n;i++){const k=n+i,p=P[k],a0=-120+i*sp,a1=a0+sp,am=(a0+a1)/2;
+ if(!p){if(g<=5)h+=`<path d="${arc(R[g-1],R[g],a0,a1)}" fill="none" style="stroke:#d5dde3;stroke-dasharray:4 4;cursor:default"/>`;continue}
+ h+=`<path tabindex="0" data-k="${k}" d="${arc(R[g-1],R[g],a0,a1)}" fill="${col(k,g,p[3])}"/>`;
+ const rm=(R[g-1]+R[g])/2,[x,y]=pt(rm,am),fs=FS[g],nm=p[0],yr=(p[1].match(/\d{4}/g)||[]).join('–');
+ let rot,lines;
+ if(g<=2){rot=am;lines=g==1?[nm,yr]:[nm.split(' ').slice(0,-1).join(' ')||nm,nm.split(' ').slice(-1)[0],yr]}
+ else{rot=am<0?am+90:am-90;const w=nm.split(' ');lines=g>=6?[nm.length>22?w[0][0]+'. '+w.slice(1).join(' '):nm]:(g==5?[w[0],w.slice(1).join(' ')]:[w.slice(0,-1).join(' ')||nm,w.slice(-1)[0],yr]);if(g==5&&yr)lines.push(yr)}
+ lines=lines.filter(Boolean);const lh=fs*1.15,y0=-(lines.length-1)*lh/2;
+ h+=`<text transform="translate(${x},${y}) rotate(${rot})" text-anchor="middle" dominant-baseline="middle" font-size="${fs}">`+lines.map((l,j)=>`<tspan x="0" y="${y0+j*lh}" ${j==0?'font-weight="600"':''}>${l}</tspan>`).join('')+`</text>`}}
+h+=`<text x="-560" y="330" text-anchor="middle" font-size="26" style="fill:#1a3a2d;font-family:Archivo,sans-serif;font-weight:700">vaderskant</text><text x="560" y="330" text-anchor="middle" font-size="26" style="fill:#8a6620;font-family:Archivo,sans-serif;font-weight:700">moederskant</text>`;
+svg.innerHTML=h;
+const info=document.getElementById('info');
+const show=e=>{const t=e.target.closest('[data-k]');if(!t)return;const k=+t.dataset.k,p=P[k];svg.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));t.classList.add('on');
+ const g=Math.floor(Math.log2(k)),rel=['Marco','ouder','grootouder','overgrootouder','betovergrootouder','oudouder','oudgrootouder','oudovergrootouder'][g]||'voorouder';
+ info.innerHTML=`<b>${p[0]}</b>${p[1]?p[1]+'<br>':''}${p[2]?p[2]+'<br>':''}<small>${rel} · ${k==1?'':(k<3*2**(g-1)?'vaderskant':'moederskant')+' · '}${p[3]?'nagetrokken in de archieven':'uit eigen of online stamboom, niet nagetrokken'}</small>`};
+svg.addEventListener('click',show);svg.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();show(e)}});
+
+/* generations */
+const G=[
+["ca. 1816","Izaak Porreij &amp; Magdaleena de Roo","Arbeiders in Schoondijke",
+`<p>Het oudste zekere echtpaar in de lijn. In 1850 is Izaak 34 en arbeider. Magdaleena, geboren in Groede als dochter van Jacob de Roo en Magdaleena Raamsdonk, is dan 45 en werkt als arbeidster. Ze was dus zo'n tien jaar ouder dan haar man. Dat was ongewoon, maar kwam in de dorpen wel voor.</p><div class="quote">Op 13 september 1845 wordt dochter Sara geboren. Ze sterft op 27 september, veertien dagen oud. Het was het jaar waarin de aardappelziekte de oogst verwoestte, en voor arbeidersgezinnen was de aardappel het hoofdvoedsel.</div><p>Magdaleena sterft op 20 juni 1850, op haar 45e. In de akte staat Izaak als 'Izaac'. In 1879 zet hij zelf zijn handtekening als 'Isaac Poreeij'.</p>`,["arbeider","Schoondijke","Groede"]],
+["1841","Pieter Porreij &amp; Elizabeth Manhave","Landmansknecht en dienstmeid",
+`<p>Pieter, geboren op 20 november 1841 in Schoondijke als zoon van arbeider Izaak en Magdaleena, is landmansknecht als hij op 21 april 1869 in Groede trouwt met dienstmeid Elizabeth Manhave, dochter van Abraham Manhave en Adriana Moerdijk. Ze krijgen in elk geval Abraham (1870, Zuidzande), Sara (1872), Izaak (1874) en Suzanna (1877).</p><div class="quote">Op 5 mei 1879 sterft Pieter in Schoondijke, 37 jaar oud. Elizabeth blijft achter met in elk geval vier jonge kinderen; de oudste is acht. Als ze in december 1933 op hoge leeftijd sterft, staat ze nog altijd vermeld als weduwe van Pieter: ze heeft hem 54 jaar overleefd.</div><p>De vernoeming is goed te zien: de tweede zoon heet Izaak, naar zijn grootvader.</p>`,["werkman","Zuidzande","Schoondijke"]],
+["1870","Abraham Porreij &amp; Maria Sara Overtveld","Van arbeiderszoon tot aardappelhandelaar",
+`<p>Abraham groeit op zonder vader. Toch staat hij bij zijn huwelijk op 5 december 1901, op zijn 31e, ingeschreven als <b>koopman</b>. Zijn bruid Maria Sara Overtveld is 22 en naaister. Haar vader Izaak Abraham Overtveld is schilder, haar moeder Jozina Janneke Risseeuw ook naaister.</p><div class="quote">In 1928 heet Abraham landbouwer, en in 1943 'handelaar in aardappelen'. Zijn grootouders kenden de aardappel als het voedsel dat in 1845 mislukte. Twee generaties later verdient de familie er de kost mee.</div><p>Op 4 augustus 1924 loopt het in Schoondijke uit de hand. Volgens de dagvaarding rent een landbouwersknecht uit het dorp met een stuk hout zwaaiend op Abraham af. Daarna stormt hij op Izaak Abraham los, roept dat hij hem "kapot" zal maken of "later nog wel eens" zal vinden, en gooit het hout naar hem toe. De officier van justitie eist zeven dagen voorwaardelijk. Op 16 januari 1925 spreekt de rechtbank in Middelburg de man vrij, omdat het bewijs onvoldoende is. Waar de ruzie over ging, staat niet in het vonnis.</p><p>Maria Sara sterft op 18 december 1943, midden in de bezetting. Abraham overleeft de verwoesting van Schoondijke in de herfst van 1944 en sterft er op 4 april 1950, 79 jaar oud.</p>`,["koopman","landbouwer","aardappelhandel"]],
+["1902","Izaak Abraham Porreij &amp; Grietje Roeda","De fotograaf van Oostburg",
+`<p>Mijn opa, geboren op 28 juni 1902 in Schoondijke, kiest een modern vak: hij wordt <b>fotograaf</b>. Op 11 april 1928 trouwt hij in Middelburg met Grietje Roeda, 22 jaar, geboren op 27 juni 1905 in Ferwerderadeel in Friesland. Haar vader Taeke Roeda was als winkelier vanuit Friesland naar Middelburg getrokken.</p><div class="quote">Het gezin woont in Oostburg. Op 22 augustus 1944 brandt in Oostburg het huis met de fotozaak van Izaak Abraham af. Grietje is alleen thuis met de kinderen. Ze weet er twee te redden, maar dochter Ike Maria, zeven jaar oud, komt om in de vlammen. Volgens de familie waren de twee geredde kinderen hoogstwaarschijnlijk mijn vader Taco, toen vijf, en zijn broer Bram. Moeder en kinderen werden in het ziekenhuis opgenomen. De Ter Neuzensche Courant van 25 augustus 1944 bericht erover onder de kop "Fotografenzaak door brand verwoest".</div><p>Op 20 juli 1949 spreekt de arrondissementsrechtbank in Middelburg de echtscheiding uit. Volgens de akte wonen ze dan allebei nog in Oostburg: hij als fotograaf, zij zonder beroep. Grietje verklaart op 12 augustus dat ze in het vonnis berust. Op verzoek van Izaak Abraham wordt de scheiding op 26 augustus 1949 in Middelburg ingeschreven (akte 120). Izaak Abraham sterft rond 1987 in Schoondijke, het dorp waar hij geboren werd.</p>`,["fotograaf","Oostburg","Middelburg"]],
+["1938","Taco Porrey &amp; Margaretha Klumpkens","Van Zeeland naar Brabant",
+`<p>Mijn vader wordt geboren op oudejaarsdag 1938 in Oostburg en krijgt de naam van zijn Friese grootvader Taeke. In de zomer van 1944, hij is dan vijf, verliest hij bij de brand van het ouderlijk huis zijn zusje Ike Maria. Hij en zijn broer Bram worden, naar alle waarschijnlijkheid, door hun moeder gered. Twee maanden later wordt zijn stad in de Slag om de Schelde in puin geschoten. In december 1966 trouwt hij in Eindhoven met Margaretha Francisca Maria Klumpkens. Daarmee verschuift de familie naar Brabant. Hij overlijdt op 13 februari 2012 in Oisterwijk.</p>`,["Oostburg","Eindhoven","Oisterwijk"]],
+["1971","Marco Porrey","Geldrop",`<p>Ik ben in 1971 in Geldrop geboren en schrijf de naam zoals de familie dat nu doet: Porrey. Ik ben de zesde generatie die hier in rechte lijn te volgen is, en de eerste die in Brabant geboren werd.</p>`,["Geldrop"]]];
+document.getElementById('gens').innerHTML=G.map(g=>`<div class="gen"><div class="yr"><span>${g[0]}</span></div><div class="story"><h3>${g[1]}</h3><div class="meta">${g[2]}</div>${g[3]}<div>${g[4].map(t=>`<span class="tag">${t}</span>`).join('')}</div></div></div>`).join('');
+
+/* lifelines */
+const Y0=1800,Y1=2030,pc=y=>(y-Y0)/(Y1-Y0)*100;
+const L=[["Izaak Porreij",1816,null,0,1],["Magdaleena de Roo",1805,1850,1],["Pieter Porreij",1841,1879,0],["Elizabeth Manhave",1837,1933,1],["Abraham Porreij",1870,1950,0],["Maria Sara Overtveld",1879,1943,1],["Izaak Abraham Porreij",1902,1987,0],["Grietje Roeda",1905,null,1,1],["Taco Porrey",1938,2012,0],["Marco Porrey",1971,2026,0]];
+const EV=[1845,1879,1928,1944.6];
+const ax=[1800,1850,1900,1950,2000].map(y=>`<span>${y}</span>`).join('');
+document.getElementById('tl').innerHTML=`<div class="axis">${ax}<span></span></div>`+L.map(r=>{const e=r[2]||(r[1]+45);return`<div class="row"><div class="nm">${r[0]}</div><div class="track">${EV.map(y=>`<div class="ev" style="left:${pc(y)}%"></div>`).join('')}<div class="bar ${r[3]?'p':''} ${r[4]?'open':''}" style="left:${pc(r[1])}%;width:${pc(e)-pc(r[1])}%" title="${r[1]}–${r[2]||'?'}"></div></div></div>`}).join('');
+
+/* map */
+const V=[["Retranchement",60,120,""],["Cadzand",150,90,""],["Groede",330,70,"ca. 1805, 1843"],["Breskens",470,40,""],["Zuidzande",200,210,"1870"],["Oostburg",300,250,"1902–1944, Taco 1938"],["Schoondijke",450,190,"ca. 1816–1950"]];
+const lk=[["Groede","Schoondijke"],["Schoondijke","Zuidzande"],["Zuidzande","Schoondijke"],["Schoondijke","Oostburg"]];
+const f=n=>V.find(v=>v[0]==n);
+let m=`<path d="M0,40 Q160,20 320,30 T640,0 L640,0 L0,0Z" fill="var(--sea)" opacity=".35"/><text x="560" y="22" class="sm" style="fill:var(--sea)">Westerschelde</text><text x="14" y="24" class="sm" style="fill:var(--sea)">Noordzee</text><text x="20" y="360" class="sm">België ↓</text>`;
+m+=lk.slice(0,1).concat([["Schoondijke","Oostburg"]]).map(([a,b])=>{const A=f(a),B=f(b);return`<line x1="${A[1]}" y1="${A[2]}" x2="${B[1]}" y2="${B[2]}" stroke="var(--lion)" stroke-width="3" stroke-dasharray="6 5"/>`}).join('');
+const Z=f("Zuidzande"),S=f("Schoondijke");m+=`<line x1="${Z[1]}" y1="${Z[2]}" x2="${S[1]}" y2="${S[2]}" stroke="var(--lion)" stroke-width="3" stroke-dasharray="6 5"/>`;
+m+=V.map(v=>{const key=v[3];return`<circle cx="${v[1]}" cy="${v[2]}" r="${key?11:6}" fill="${key?'var(--sea)':'var(--mute)'}" stroke="var(--bg)" stroke-width="3"/><text x="${v[1]}" y="${v[2]+30}" text-anchor="middle">${v[0]}</text>${key?`<text x="${v[1]}" y="${v[2]+47}" text-anchor="middle" class="sm">${key}</text>`:''}`}).join('');
+m+=`<text x="380" y="330" class="sm">→ Middelburg · Eindhoven · Geldrop · Oisterwijk</text>`;
+document.getElementById('map').innerHTML=m;
+
+/* gallery */
+const st=document.getElementById('strip');const mv=d=>st.scrollBy({left:d*(st.querySelector('figure').offsetWidth+16),behavior:'smooth'});document.getElementById('pv').onclick=()=>mv(-1);document.getElementById('nx').onclick=()=>mv(1);st.addEventListener('keydown',e=>{if(e.key=='ArrowRight')mv(1);if(e.key=='ArrowLeft')mv(-1)});
+/* sources */
+const S2=[["Huwelijk Izaak Abraham Porreij × Grietje Roeda, Middelburg 11-04-1928, akte 34","zar:544EDFAB-63D0-486E-AEEB-C7E992A443B8"],["Strafvonnis Arrondissementsrechtbank Middelburg nr. 20, 16-01-1925 (toegang 701, inv. 301, scans 80–81), Abraham en Izaak Abraham Porreij als slachtoffer","zar:"],["Echtscheidingsakte Izaak Abraham Porreij en Grietje Roeda, Middelburg 26-08-1949, akte 120 (MDB-H-1949, folio 121)","zar:"],["Overlijden Ike Maria Porreij, Oostburg 22-08-1944, akte 51","zar:EF73BB66-8B39-496D-8DCF-278D2E25CC76"],["Ter Neuzensche Courant 25-08-1944, p. 3: Fotografenzaak door brand verwoest (Krantenbank Zeeland)","zar:"],["Bijdragen tot de geschiedenis van West-Zeeuws-Vlaanderen, p. 83: kroniek 1944, '22 augustus: Brand in het huis van I. A. Porreij'","zar:"],["Geboorte Izaak Abraham Porreij, Schoondijke 28-06-1902, akte 25","zar:AF632E50-AF4C-48FA-80FD-B2242D19E357"],["Huwelijk Abraham Porreij × Maria Sara Overtveld, Schoondijke 05-12-1901, akte 20","zar:F6654435-59F2-4A43-9A5B-BBC7A412FFF1"],["Overlijden Maria Sara Overtveld, Schoondijke 18-12-1943, akte 18","zar:A55D3B73-6612-4207-8CC2-3930AA6362A8"],["Overlijden Abraham Porreij, Schoondijke 04-04-1950, akte 8","zar:A2BAD613-01E4-49A3-9020-393D8FE9CD83"],["Geboorte Abraham Porreij, Zuidzande 16-08-1870, akte 15","zar:6F1CF12E-2C95-48FE-871B-4ED5A9940ED2"],["Overlijden Pieter Porreij, Schoondijke 05-05-1879, akte 22","zar:52CDFD67-D136-4753-AA25-DEFFE75BBC8F"],["Overlijden Elizabeth Manhave, Schoondijke 11-12-1933, akte 18","zar:4B1C2111-339B-41F3-9431-466FE380D94D"],["Overlijden Magdaleena de Roo, Schoondijke 20-06-1850, akte 28","zar:60A92B75-16AA-4281-86F5-A12E698226F4"],["Geboorte Sara Porreij, Schoondijke 13-09-1845, akte 53","zar:F6637D21-7BDB-4BB8-BFD3-FECE5F15D9EF"],["Overlijden Taeke Roeda, Middelburg 17-03-1950, akte 72","zar:5A594221-364B-4BA8-B383-D996F4A47D0A"],["Overlijden IJtje Dijkstra, Middelburg 27-02-1956, akte 51","zar:01A8A72C-3DF2-45DE-8779-D09B8DF154DA"],["Doop met vader Isaac Poreij, Groede (NG doopregister 1750–1797)","zar:57782b4a-0737-6af0-49bf-cbff5b7d3e10"],["Doop Suzanne Poraij, Waalse kerk Cadzand 14-04-1716","zar:762f11d7-fd6e-e486-cf01-64075514feb9"],["Doop David Poree, zoon van Abraham Poree en Esther van Houtte, Waalse kerk Cadzand 17-01-1698","zar:ec7a9ea9-5ad7-9175-86a4-15bebb7c3ab1"],["Geboorte Pieter Poreij, Schoondijke 20-11-1841, akte 72","zar:1DCF9684-0EC6-482D-9EE2-1B2C17CE486C"],["Huwelijk Pieter Poreij × Elizabeth Manhave, Groede 21-04-1869, akte 4","zar:1837AE99-02EA-4890-82C0-F9DB806F5207"],["Geboorte Elizabeth Manhave, Groede 12-04-1837, akte 29","zar:B031B684-8ABB-485D-97D0-7177A0E9C502"],["Elisabeth Ergo-Porrey, Van Geslacht tot Geslacht (Uitgeverij Pieters, Groede, 2e druk 1979): stamboom en foto's","zar:"],["Geboorte Grietje Roeda, Ferwerderadeel 27-06-1905, akte 121 (Tresoar)","frl:9b37afd2-09ce-11e5-b1a8-5f532faa3f53"],["Geboorte Maria Sara Overtveld, Schoondijke 18-07-1879","zar:2B157154-BCC5-4CFC-A023-0CC427400D60"],["Huwelijk Taeke Roeda × Ytje Dijkstra, Ferwerderadeel 01-11-1898, akte 67 (Tresoar)","frl:9fdf2962-ba6a-9ffa-6b73-8936ecf81c95"],["Geboorte Taeke Roeda, Ferwerderadeel 22-04-1872, akte 103 (Tresoar)","frl:7d6ee7a2-f02c-cb2f-0c90-ac796dadcd6c"],["Huwelijk Frans Jans Roeda × Jitske Taekes Rooda, Ferwerderadeel 29-05-1862, akte 42 (Tresoar)","frl:77b2e44a-cad7-502a-872b-eb29e591286a"],["Overlijden Jitske Taekes Rooda, Ferwerderadeel 09-06-1873, akte 95 (Tresoar)","frl:1a732b0b-cded-f8de-0e0a-102dc5cee92d"],["Huwelijk Frans Jans Roeda × Woutertje Cornelis Kool, Ferwerderadeel 10-09-1874, akte 86 (Tresoar)","frl:3a319ea4-2971-aa5d-6a98-e23a136fc668"],["Huwelijk Martinus J. H. Klumpkens × Christina E. Meulders, Beek en Donk 10-09-1940, akte 19 (BHIC)","bhi:2cd124d9-aa25-5ede-cd02-8f0fb526d7e9"],["Geboorte Martinus Josephus Hubertus Klumpkens, Echt 31-03-1911, akte 59 (RHCL)","rhl:5dd55441-2c1d-93b7-bd39-4b4066a12121"],["Huwelijk Petrus Klumpkens × Maria C. M. Meijers, Thorn 18-04-1910, akte 4 (RHCL)","rhl:ac192983-cf9f-11fa-1731-87173d3b00df"],["Geboorte Petrus Klumpkens, Antwerpen 12-10-1885 (Rijksarchief België)","abb:5aee083e-0476-f5cb-0f92-1d76925f0372"],["Overlijden Maria C. M. Meijers, Echt 05-10-1916, akte 83 (RHCL)","rhl:d1bbfbaa-ed24-7c6c-8b39-78473b1d7049"],["Huwelijk Petrus Klumpkens × Maria Koert, Echt 22-05-1918, akte 30 (RHCL)","rhl:3bdb977e-0980-7a99-1ad5-685da31bd66a"],["Overlijden Petrus Klumpkens, Eindhoven 02-04-1965, akte 338 (BHIC)","bhi:021c317a-d446-294c-17d1-209a4a353674"],["Huwelijk Antonius Meulders × Arnoldina van de Meulenhof, Gemert 10-01-1906, akte 3 (BHIC)","bhi:7e187bb9-9c64-9cb2-1ec4-c88f49c7af8c"],["Overlijden Antonius Meulders, Beek en Donk 04-10-1947, akte 41 (BHIC)","bhi:95d98638-617d-0129-5f8d-942cd326f67b"],["Overlijden Arnoldina van de Meulenhof, Beek en Donk 01-01-1958, akte 1 (BHIC)","bhi:dbb91019-7302-62df-1fc0-14fee67a23b8"],["Geboorte Johannes Hubertus Klumpkens, Roermond 09-11-1858, akte 239 (RHCL)","rhl:3dfc4875-a223-0400-9eca-88fcef08669a"],["Overlijden Mechtildis P. H. Laarmans, Eindhoven 02-03-1928, akte 158 (BHIC)","bhi:50eec839-a552-66ed-55db-c9ff8b65e5ca"],["Overlijden Joannes Jacobus Hubertus Klumpkens, Roermond 22-11-1889, akte 163 (RHCL)","rhl:ac19132f-beda-d616-67e1-5011880c3aa5"],["Overlijden Margaretha Dijls, Roermond 21-11-1894, akte 222 (RHCL)","rhl:52586fda-b1d0-e9f3-397e-e921ea472912"],["Huwelijk Theodore Clumpkens × Marguerite Cox, Maasniel 25-04-1817, akte 27 (RHCL)","rhl:d5d7755c-8208-7d9f-08b6-7ec716afc510"],["Huwelijk Joannes Jacobus Hubertus Klumpkens × Margaretha Dyls, Roermond 23-10-1849, akte 43 (RHCL)","rhl:c94eedaa-b37f-291c-0f42-19aa06232c06"],["Overlijden Theodorus Klumpkens, Roermond 17-08-1863, akte 123 (RHCL)","rhl:62ec444b-c392-fff7-b759-95cd321df6bb"],["Overlijden Margaretha Cox, Roermond 16-10-1862, akte 122 (RHCL)","rhl:5f9cc964-3b9f-de84-12b5-4ea2dc1f8d27"],["Overlijden Josef Dijls, Maasniel 05-01-1829, akte 2 (RHCL)","rhl:24cae443-a822-c84d-714d-2141cd573fd6"],["Overlijden Odilia Evers, Maasniel 12-02-1862, akte 8 (RHCL)","rhl:74afb00e-9d3d-8331-cbc2-023220ece2f7"],["Overlijden Johannes Laarmans, Roermond 11-02-1879, akte 21 (RHCL)","rhl:b848d9a7-79ba-70ee-8756-63050628267f"],["Overlijden Anna Margaretha Bischofs, Roermond 17-03-1893, akte 58 (RHCL)","rhl:92e248da-e4f1-fcce-307e-dc69af88e6f9"]];
+document.getElementById('src').innerHTML=S2.map(s=>s[1]=='zar:'?`<li>${s[0]} (eigen onderzoek)</li>`:`<li><a href="https://www.openarchieven.nl/${s[1]}">${s[0]}</a></li>`).join('')+`<li><a href="https://liberationroute.com/pois/1060">Liberation Route: Oostburg, verwoesting en wederopbouw (bombardement 11-10-1944)</a></li><li><a href="https://en.wikipedia.org/wiki/Cadzand">Wikipedia: Cadzand (Hugenotenvluchtelingen na 1685)</a></li><li><a href="https://en.wikipedia.org/wiki/Schoondijke">Wikipedia: Schoondijke (inwonertal 1840, oorlogsschade 1944)</a></li><li>Stamboom moederskant vóór ca. 1780: eigen familieonderzoek, nog niet nagetrokken</li><li>Friese generaties vóór 1800: online stambomen (WeRelate, HVNF), nog niet nagetrokken</li>`;
+}
+</script>
+</body>
+</html>

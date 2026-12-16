@@ -7,6 +7,7 @@ Cloudflare Pages-project voor porrey.nl. Zelfde opzet als boshuisje-oisterwijk: 
 | Bestand | Wat |
 |---|---|
 | `index.html` | De hele website (opmaak en werking zitten erin) |
+| `stamboom/index.html` | De stamboompagina (porrey.nl/stamboom/), met foto's in `stamboom/img/` |
 
 ## Online zetten
 
@@ -40,4 +41,3 @@ In het contactbericht zie je in het veld `taal` welke taal de afzender gebruikte
 
 
 - Foto's van motoren en skyrunning
-- Stamboom zodra die er is
