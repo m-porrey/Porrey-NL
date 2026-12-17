@@ -65,7 +65,7 @@ a{color:var(--sea)}
    </div>
   </div>
   <div id="fanbox">
-   <svg id="fan" viewBox="-816 -816 1632 1225" role="img" aria-label="Waaierdiagram met de voorouders van Marco Porreij"></svg>
+   <svg id="fan" viewBox="-935 -935 1870 1490" role="img" aria-label="Waaierdiagram met de voorouders van Marco Porreij"></svg>
    <div id="info" aria-live="polite"><b>Klik op een naam</b><small>Links in groen de vaderskant (Porreij), rechts in goud de moederskant (Klumpkens). Volle kleur: nagetrokken in de archieven. Lichte kleur: uit eigen familieonderzoek of online stambomen, nog niet bevestigd.</small></div>
   </div>
  </div>
@@ -375,31 +375,34 @@ const P={
 256:["Isaac Poreij","","Liet tussen 1766 en 1782 kinderen dopen in Groede, onder wie Janna (1768) en Pieter (1770). Vermoedelijk de Isaac Poraij die op 18-01-1724 in de Waalse kerk van Cadzand werd gedoopt; dat is de laatste onbewezen schakel naar de Hugenoten.",1],257:["Sara Kraimes","","Genoemd in de doopinschrijvingen van haar kinderen in Groede, 1766–1782.",1],
 258:["Abraham Timmerman","","Genoemd in de overlijdensakte van zijn dochter Susanna, Groede 1804.",1],259:["Cornelia Boekhout","","Genoemd in de overlijdensakte van haar dochter Susanna, Groede 1804. De naam Boekhout keert vier generaties later terug bij Francina Boekhout.",1],
 262:["Isaac Poreij","","Dezelfde man als nummer 256: Pieter en Janna Poreij waren broer en zus, dus hun kleinkinderen Isaac en Sara waren neef en nicht.",1],263:["Sara Kraimes","","Dezelfde vrouw als nummer 257.",1],
-384:["Joannes Clumpkens","","Genoemd in de doopinschrijving van zijn zoon Bartholomeus, Swalmen 12-04-1745.",1],385:["Mechtildis Hermans","","Genoemd in de doopinschrijving van haar zoon Bartholomeus, Swalmen 12-04-1745.",1]};
+384:["Joannes Clumpkens","","Genoemd in de doopinschrijving van zijn zoon Bartholomeus, Swalmen 12-04-1745.",1],385:["Mechtildis Hermans","","Genoemd in de doopinschrijving van haar zoon Bartholomeus, Swalmen 12-04-1745.",1],
+512:["Pierre Porée","x Cadzand, kinderen 1714–1724","Ook geschreven Porai. Liet in de Waalse kerk van Cadzand Abraham (1714), Pierre (1718) en Isaac (1724) dopen. Of die Isaac dezelfde is als de Isaac Poreij die vanaf 1766 in Groede kinderen liet dopen, is niet bewezen — vandaar de stippellijn.",0],513:["Marie Taillie","","Moeder van de in 1724 gedoopte Isaac. Bij de doop van Pierre in 1718 trad Ester van Houte op als grootmoeder; van welke kant is niet vastgesteld. De naam Van Houte komt vier generaties later opnieuw in de familie voor.",0],
+1024:["Abraham Porée","in 1698 in Cadzand","De gevluchte Hugenoot uit Guemps bij Calais, in 1698 aantoonbaar in de Franse kerk van Cadzand. Het begin van de familie in Nederland — maar de schakel naar Groede is nog niet sluitend.",0]};
 
 /* fan chart */
-const R=[60,140,215,330,445,555,660,760,806],FS=[0,17,15,14,12,11,10,8.5,0];
+const R=[60,140,215,330,445,555,660,760,806,864,922],FS=[0,17,15,14,12,11,10,8.5,0,0,0];
 const svg=document.getElementById('fan'),ns='http://www.w3.org/2000/svg';
 const rad=a=>(a-90)*Math.PI/180,pt=(r,a)=>[r*Math.cos(rad(a)),r*Math.sin(rad(a))];
 const arc=(r0,r1,a0,a1)=>{const[x0,y0]=pt(r1,a0),[x1,y1]=pt(r1,a1),[x2,y2]=pt(r0,a1),[x3,y3]=pt(r0,a0),l=a1-a0>180?1:0;return`M${x0},${y0}A${r1},${r1} 0 ${l} 1 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${l} 0 ${x3},${y3}Z`};
 const col=(k,g,v)=>{const pat=k<3*2**(g-1);if(pat)return v?`hsl(152 ${34-g*2}% ${30+g*6}%)`:`hsl(150 18% 86%)`;return v?`hsl(40 ${55-g*2}% ${52+g*4}%)`:`hsl(42 40% 88%)`};
 let h='';
 h+=`<circle r="${R[0]}" fill="#14212b" data-k="1" style="cursor:pointer"/><text text-anchor="middle" y="-4" style="fill:#fff;font-weight:600;font-size:17px">Marco</text><text text-anchor="middle" y="16" style="fill:#c9d6df;font-size:13px">1971</text>`;
-for(let g=1;g<=8;g++){const n=2**g,sp=240/n;for(let i=0;i<n;i++){const k=n+i,p=P[k],a0=-120+i*sp,a1=a0+sp,am=(a0+a1)/2;
+for(let g=1;g<=10;g++){const n=2**g,sp=240/n;for(let i=0;i<n;i++){const k=n+i,p=P[k],a0=-120+i*sp,a1=a0+sp,am=(a0+a1)/2;
  if(!p){if(g<=5)h+=`<path d="${arc(R[g-1],R[g],a0,a1)}" fill="none" style="stroke:#d5dde3;stroke-dasharray:4 4;cursor:default"/>`;continue}
- h+=`<path tabindex="0" data-k="${k}" d="${arc(R[g-1],R[g],a0,a1)}" fill="${col(k,g,p[3])}" ${g==8?'stroke="#fff" stroke-width="1"':''}/>`;
- if(g==8)continue;
+ h+=`<path tabindex="0" data-k="${k}" d="${arc(R[g-1],R[g],a0,a1)}" fill="${g>=9?'#fdf6e8':col(k,g,p[3])}" ${g>=9?'stroke="#8a6620" stroke-width="3" stroke-dasharray="7 5"':(g==8?'stroke="#fff" stroke-width="1"':'')}/>`;
+ if(g>=8)continue;
  const rm=(R[g-1]+R[g])/2,[x,y]=pt(rm,am),fs=FS[g],nm=p[0],yr=(p[1].match(/\d{4}/g)||[]).join('–');
  let rot,lines;
  if(g<=2){rot=am;lines=g==1?[nm,yr]:[nm.split(' ').slice(0,-1).join(' ')||nm,nm.split(' ').slice(-1)[0],yr]}
  else{rot=am<0?am+90:am-90;const w=nm.split(' ');lines=g>=6?[nm.length>22?w[0][0]+'. '+w.slice(1).join(' '):nm]:(g==5?[w[0],w.slice(1).join(' ')]:[w.slice(0,-1).join(' ')||nm,w.slice(-1)[0],yr]);if(g==5&&yr)lines.push(yr)}
  lines=lines.filter(Boolean);const lh=fs*1.15,y0=-(lines.length-1)*lh/2;
  h+=`<text transform="translate(${x},${y}) rotate(${rot})" text-anchor="middle" dominant-baseline="middle" font-size="${fs}">`+lines.map((l,j)=>`<tspan x="0" y="${y0+j*lh}" ${j==0?'font-weight="600"':''}>${l}</tspan>`).join('')+`</text>`}}
-h+=`<text x="-600" y="345" text-anchor="middle" font-size="26" style="fill:#1a3a2d;font-family:Archivo,sans-serif;font-weight:700">vaderskant</text><text x="600" y="345" text-anchor="middle" font-size="26" style="fill:#8a6620;font-family:Archivo,sans-serif;font-weight:700">moederskant</text>`;
+h+=`<g font-family="Archivo,sans-serif"><path d="M-788,455 C-700,500 -600,505 -520,500" fill="none" stroke="#8a6620" stroke-width="1.6" stroke-dasharray="5 3"/><circle cx="-788" cy="455" r="4" fill="#8a6620"/><text x="-500" y="430" font-size="21" font-weight="700" style="fill:#8a6620">onder voorbehoud: de Franse schakel</text><text x="-500" y="462" font-size="19" style="fill:#3b4a44">Pierre Por\u00e9e \u00d7 Marie Taillie \u2014 Waalse kerk van Cadzand, 1714\u20131724</text><text x="-500" y="488" font-size="19" style="fill:#3b4a44">Abraham Por\u00e9e \u2014 gevlucht uit Guemps bij Calais, in 1698 in Cadzand</text><text x="-500" y="514" font-size="17" style="fill:#6b7a73">Gestippeld: dat Isaac Poreij uit Groede hun zoon en kleinzoon is, staat nog niet in een akte.</text></g>`;
+h+=`<text x="-760" y="250" text-anchor="middle" font-size="26" style="fill:#1a3a2d;font-family:Archivo,sans-serif;font-weight:700">vaderskant</text><text x="760" y="250" text-anchor="middle" font-size="26" style="fill:#8a6620;font-family:Archivo,sans-serif;font-weight:700">moederskant</text>`;
 svg.innerHTML=h;
 const info=document.getElementById('info');
 const show=e=>{const t=e.target.closest('[data-k]');if(!t)return;const k=+t.dataset.k,p=P[k];svg.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));t.classList.add('on');
- const g=Math.floor(Math.log2(k)),rel=['Marco','ouder','grootouder','overgrootouder','betovergrootouder','oudouder','oudgrootouder','oudovergrootouder','oudbetovergrootouder'][g]||'voorouder';
+ const g=Math.floor(Math.log2(k)),rel=['Marco','ouder','grootouder','overgrootouder','betovergrootouder','oudouder','oudgrootouder','oudovergrootouder','oudbetovergrootouder','stamouder','stamgrootouder'][g]||'voorouder';
  info.innerHTML=`<b>${p[0]}</b>${p[1]?p[1]+'<br>':''}${p[2]?p[2]+'<br>':''}<small>${rel} · ${k==1?'':(k<3*2**(g-1)?'vaderskant':'moederskant')+' · '}${p[3]?'nagetrokken in de archieven':'uit eigen of online stamboom, niet nagetrokken'}</small>`};
 svg.addEventListener('click',show);svg.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();show(e)}});
 
