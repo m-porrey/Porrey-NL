@@ -59,13 +59,13 @@ a{color:var(--sea)}
    <p style="font-size:20px;color:#f3f1ea;margin:14px 0 0">Van Hugenoten uit Calais, via de polders van Zeeuws-Vlaanderen, naar Brabant.</p>
    <p>Arbeiders, een naaister, een aardappelhandelaar en een fotograaf. De stamlijn Porrey, in oude akten gespeld als Porreij, is in de archieven met akten terug te volgen tot 1770 in Groede, en via de Waalse kerk van Cadzand met grote waarschijnlijkheid tot de Hugenoot Abraham Porée uit de streek van Calais. Aan vaderskant komen Friese winkeliers en schippers erbij, aan moederskant Limburgse schrijnwerkers en Brabantse families.</p>
    <div class="stats">
-    <div><b>8</b>generaties in de waaier</div>
-    <div><b>161</b>voorouders bij naam</div>
+    <div><b>9</b>generaties in de waaier</div>
+    <div><b>169</b>voorouders bij naam</div>
     <div><b>1660</b>oudste stamvader</div>
    </div>
   </div>
   <div id="fanbox">
-   <svg id="fan" viewBox="-770 -770 1540 1160" role="img" aria-label="Waaierdiagram met de voorouders van Marco Porreij"></svg>
+   <svg id="fan" viewBox="-816 -816 1632 1225" role="img" aria-label="Waaierdiagram met de voorouders van Marco Porreij"></svg>
    <div id="info" aria-live="polite"><b>Klik op een naam</b><small>Links in groen de vaderskant (Porreij), rechts in goud de moederskant (Klumpkens). Volle kleur: nagetrokken in de archieven. Lichte kleur: uit eigen familieonderzoek of online stambomen, nog niet bevestigd.</small></div>
   </div>
  </div>
@@ -371,37 +371,44 @@ const P={
 184:["Abele Wybrens","","Nog zonder achternaam; zijn zoon heette na 1811 Hofman. Genoemd in de overlijdensakte van die zoon, 1845.",1],185:["Sytske Jans","","Genoemd in de overlijdensakte van haar zoon, 1845.",1],
 220:["Petrus van Vlorop","","Genoemd in de overlijdensakte van zijn zoon, Thorn 1863.",1],221:["Catharina Brons","","Genoemd in de overlijdensakte van haar zoon, Thorn 1863.",1],
 224:["Christianus Meulders","","Afgeleid uit het patroniem Christiani in het trouwregister van Erp, 1801; nog niet in een akte teruggevonden.",0],
-226:["Petrus Smits","","Afgeleid uit het patroniem Petri in het trouwregister van Erp, 1801; nog niet in een akte teruggevonden.",0]};
+226:["Petrus Smits","","Afgeleid uit het patroniem Petri in het trouwregister van Erp, 1801; nog niet in een akte teruggevonden.",0],
+256:["Isaac Poreij","","Liet tussen 1766 en 1782 kinderen dopen in Groede, onder wie Janna (1768) en Pieter (1770). Vermoedelijk de Isaac Poraij die op 18-01-1724 in de Waalse kerk van Cadzand werd gedoopt; dat is de laatste onbewezen schakel naar de Hugenoten.",1],257:["Sara Kraimes","","Genoemd in de doopinschrijvingen van haar kinderen in Groede, 1766–1782.",1],
+258:["Abraham Timmerman","","Genoemd in de overlijdensakte van zijn dochter Susanna, Groede 1804.",1],259:["Cornelia Boekhout","","Genoemd in de overlijdensakte van haar dochter Susanna, Groede 1804. De naam Boekhout keert vier generaties later terug bij Francina Boekhout.",1],
+262:["Isaac Poreij","","Dezelfde man als nummer 256: Pieter en Janna Poreij waren broer en zus, dus hun kleinkinderen Isaac en Sara waren neef en nicht.",1],263:["Sara Kraimes","","Dezelfde vrouw als nummer 257.",1],
+384:["Joannes Clumpkens","","Genoemd in de doopinschrijving van zijn zoon Bartholomeus, Swalmen 12-04-1745.",1],385:["Mechtildis Hermans","","Genoemd in de doopinschrijving van haar zoon Bartholomeus, Swalmen 12-04-1745.",1]};
 
 /* fan chart */
-const R=[60,140,215,330,445,555,660,760],FS=[0,17,15,14,12,11,10,8.5];
+const R=[60,140,215,330,445,555,660,760,806],FS=[0,17,15,14,12,11,10,8.5,0];
 const svg=document.getElementById('fan'),ns='http://www.w3.org/2000/svg';
 const rad=a=>(a-90)*Math.PI/180,pt=(r,a)=>[r*Math.cos(rad(a)),r*Math.sin(rad(a))];
 const arc=(r0,r1,a0,a1)=>{const[x0,y0]=pt(r1,a0),[x1,y1]=pt(r1,a1),[x2,y2]=pt(r0,a1),[x3,y3]=pt(r0,a0),l=a1-a0>180?1:0;return`M${x0},${y0}A${r1},${r1} 0 ${l} 1 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${l} 0 ${x3},${y3}Z`};
 const col=(k,g,v)=>{const pat=k<3*2**(g-1);if(pat)return v?`hsl(152 ${34-g*2}% ${30+g*6}%)`:`hsl(150 18% 86%)`;return v?`hsl(40 ${55-g*2}% ${52+g*4}%)`:`hsl(42 40% 88%)`};
 let h='';
 h+=`<circle r="${R[0]}" fill="#14212b" data-k="1" style="cursor:pointer"/><text text-anchor="middle" y="-4" style="fill:#fff;font-weight:600;font-size:17px">Marco</text><text text-anchor="middle" y="16" style="fill:#c9d6df;font-size:13px">1971</text>`;
-for(let g=1;g<=7;g++){const n=2**g,sp=240/n;for(let i=0;i<n;i++){const k=n+i,p=P[k],a0=-120+i*sp,a1=a0+sp,am=(a0+a1)/2;
+for(let g=1;g<=8;g++){const n=2**g,sp=240/n;for(let i=0;i<n;i++){const k=n+i,p=P[k],a0=-120+i*sp,a1=a0+sp,am=(a0+a1)/2;
  if(!p){if(g<=5)h+=`<path d="${arc(R[g-1],R[g],a0,a1)}" fill="none" style="stroke:#d5dde3;stroke-dasharray:4 4;cursor:default"/>`;continue}
- h+=`<path tabindex="0" data-k="${k}" d="${arc(R[g-1],R[g],a0,a1)}" fill="${col(k,g,p[3])}"/>`;
+ h+=`<path tabindex="0" data-k="${k}" d="${arc(R[g-1],R[g],a0,a1)}" fill="${col(k,g,p[3])}" ${g==8?'stroke="#fff" stroke-width="1"':''}/>`;
+ if(g==8)continue;
  const rm=(R[g-1]+R[g])/2,[x,y]=pt(rm,am),fs=FS[g],nm=p[0],yr=(p[1].match(/\d{4}/g)||[]).join('–');
  let rot,lines;
  if(g<=2){rot=am;lines=g==1?[nm,yr]:[nm.split(' ').slice(0,-1).join(' ')||nm,nm.split(' ').slice(-1)[0],yr]}
  else{rot=am<0?am+90:am-90;const w=nm.split(' ');lines=g>=6?[nm.length>22?w[0][0]+'. '+w.slice(1).join(' '):nm]:(g==5?[w[0],w.slice(1).join(' ')]:[w.slice(0,-1).join(' ')||nm,w.slice(-1)[0],yr]);if(g==5&&yr)lines.push(yr)}
  lines=lines.filter(Boolean);const lh=fs*1.15,y0=-(lines.length-1)*lh/2;
  h+=`<text transform="translate(${x},${y}) rotate(${rot})" text-anchor="middle" dominant-baseline="middle" font-size="${fs}">`+lines.map((l,j)=>`<tspan x="0" y="${y0+j*lh}" ${j==0?'font-weight="600"':''}>${l}</tspan>`).join('')+`</text>`}}
-h+=`<text x="-560" y="330" text-anchor="middle" font-size="26" style="fill:#1a3a2d;font-family:Archivo,sans-serif;font-weight:700">vaderskant</text><text x="560" y="330" text-anchor="middle" font-size="26" style="fill:#8a6620;font-family:Archivo,sans-serif;font-weight:700">moederskant</text>`;
+h+=`<text x="-600" y="345" text-anchor="middle" font-size="26" style="fill:#1a3a2d;font-family:Archivo,sans-serif;font-weight:700">vaderskant</text><text x="600" y="345" text-anchor="middle" font-size="26" style="fill:#8a6620;font-family:Archivo,sans-serif;font-weight:700">moederskant</text>`;
 svg.innerHTML=h;
 const info=document.getElementById('info');
 const show=e=>{const t=e.target.closest('[data-k]');if(!t)return;const k=+t.dataset.k,p=P[k];svg.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));t.classList.add('on');
- const g=Math.floor(Math.log2(k)),rel=['Marco','ouder','grootouder','overgrootouder','betovergrootouder','oudouder','oudgrootouder','oudovergrootouder'][g]||'voorouder';
+ const g=Math.floor(Math.log2(k)),rel=['Marco','ouder','grootouder','overgrootouder','betovergrootouder','oudouder','oudgrootouder','oudovergrootouder','oudbetovergrootouder'][g]||'voorouder';
  info.innerHTML=`<b>${p[0]}</b>${p[1]?p[1]+'<br>':''}${p[2]?p[2]+'<br>':''}<small>${rel} · ${k==1?'':(k<3*2**(g-1)?'vaderskant':'moederskant')+' · '}${p[3]?'nagetrokken in de archieven':'uit eigen of online stamboom, niet nagetrokken'}</small>`};
 svg.addEventListener('click',show);svg.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();show(e)}});
 
 /* generations */
 const G=[
+["ca. 1766","Isaac Poreij &amp; Sara Kraimes","De oudste generatie in de waaier",
+`<p>De negende generatie, en voorlopig de oudste die bij naam bekend is. Tussen 1766 en 1782 laten Isaac Poreij en Sara Kraimes hun kinderen dopen in Groede: Janna op 17 juli 1768, Pieter op 28 oktober 1770. Die twee zijn broer en zus, en hun kleinkinderen Isaac Poreij en Sara Permetier zouden een halve eeuw later met elkaar trouwen — in de kleine polderdorpen bleef de kring klein.</p><p>Hun eigen huwelijk is nog niet gevonden. De trouwregisters van Groede zijn alleen als fotokopie in de studiezaal in Middelburg te raadplegen, en de begraafboeken over 1746–1796 gingen in mei 1940 verloren. Daarmee staat ook de laatste schakel naar Frankrijk nog open: is deze Isaac dezelfde als de Isaac Poraij die op 18 januari 1724 in de Waalse kerk van Cadzand werd gedoopt, kleinzoon van de uit Guemps gevluchte Abraham Porée? De namen, de plaats en de jaartallen passen; het bewijs ligt in een boek dat niet online staat.</p>`,["Groede","doopboek","open vraag"]],
 ["1770","Pieter Porreij &amp; Susanna Timmerman","Werklieden in Groede",
-`<p>De oudste generatie die nu met akten vaststaat. Pieter Porreij en Susanna Timmerman wonen in Groede, het dorp waar na 1685 een groot deel van de Hugenoten uit Guînes neerstreek. Op 29 mei 1796 laten ze in de Nederduits Gereformeerde kerk van Groede dochter Cornelia dopen; getuigen zijn Jacob Timmerman en Janna Poreij.</p><div class="quote">Hun zoon Isaac, werkman, trouwt op 2 augustus 1815 in Schoondijke met de achttienjarige Sara Permetier. Haar moeder heet ook Poreij: in de kleine polderdorpen trouwden families vaak meer dan eens met elkaar. Op 6 februari 1816 wordt hun zoon Izaak geboren.</div><p>Pieter zelf werd op 28 oktober 1770 in Groede gedoopt, als zoon van Isaac Poreij en Sara Kraimes. Waarschijnlijk was die Isaac in 1724 gedoopt in de Waalse kerk van Cadzand, als kleinzoon van de gevluchte Abraham Porée. Susanna stierf in 1804, nog geen dertig jaar oud. Pieter hertrouwde met Johanna van de Plasse en diende in de Franse tijd als kanonnier en kustbewaarder aan de Westerschelde. Hij stierf op 9 juni 1807 in Groede, 38 jaar oud. Zijn zoon Isaac was toen twaalf.</p>`,["Groede","werkman","Schoondijke"]],
+`<p>Pieter Porreij en Susanna Timmerman wonen in Groede, het dorp waar na 1685 een groot deel van de Hugenoten uit Guînes neerstreek. Op 29 mei 1796 laten ze in de Nederduits Gereformeerde kerk van Groede dochter Cornelia dopen; getuigen zijn Jacob Timmerman en Janna Poreij.</p><div class="quote">Hun zoon Isaac, werkman, trouwt op 2 augustus 1815 in Schoondijke met de achttienjarige Sara Permetier. Haar moeder heet ook Poreij: in de kleine polderdorpen trouwden families vaak meer dan eens met elkaar. Op 6 februari 1816 wordt hun zoon Izaak geboren.</div><p>Pieter zelf werd op 28 oktober 1770 in Groede gedoopt, als zoon van Isaac Poreij en Sara Kraimes. Waarschijnlijk was die Isaac in 1724 gedoopt in de Waalse kerk van Cadzand, als kleinzoon van de gevluchte Abraham Porée. Susanna stierf in 1804, nog geen dertig jaar oud. Pieter hertrouwde met Johanna van de Plasse en diende in de Franse tijd als kanonnier en kustbewaarder aan de Westerschelde. Hij stierf op 9 juni 1807 in Groede, 38 jaar oud. Zijn zoon Isaac was toen twaalf.</p>`,["Groede","werkman","Schoondijke"]],
 ["ca. 1816","Izaak Porreij &amp; Magdaleena de Roo","Arbeiders in Schoondijke",
 `<p>Izaak wordt op 6 februari 1816 in Schoondijke geboren als zoon van Isaac Poreij en Sara Permetier. Op 29 juli 1840 trouwt hij er met Magdaleena de Roo. In 1850 is hij 34 en arbeider. Magdaleena, geboren in Groede als dochter van Jacob de Roo en Magdaleena Raamsdonk, is dan 45 en werkt als arbeidster. Ze was dus zo'n tien jaar ouder dan haar man. Dat was ongewoon, maar kwam in de dorpen wel voor.</p><div class="quote">Op 13 september 1845 wordt dochter Sara geboren. Ze sterft op 27 september, veertien dagen oud. Het was het jaar waarin de aardappelziekte de oogst verwoestte, en voor arbeidersgezinnen was de aardappel het hoofdvoedsel.</div><p>Magdaleena sterft op 20 juni 1850, op haar 45e. In de akte staat Izaak als 'Izaac'. In 1854 hertrouwt hij met Suzanna Dubbelman. In 1879 zet hij zelf zijn handtekening als 'Isaac Poreeij'.</p><p>In het familieboek leeft hij voort als 'bedelaar Pieter' (tante Bet haalt de namen door elkaar). Hij woonde in een rijtje arbeidershuisjes aan de Oude Menne bij Schoondijke en scharrelde volgens de overlevering zijn kost bij de boeren bij elkaar. Toen hij zeventig werd, ging hij de boeren langs om ze te bedanken.</p>`,["arbeider","Schoondijke","Groede"]],
 ["1841","Pieter Porreij &amp; Elizabeth Manhave","Landmansknecht en dienstmeid",
