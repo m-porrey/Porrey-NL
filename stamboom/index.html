@@ -460,10 +460,10 @@ document.getElementById('gens').innerHTML=G.map(g=>`<div class="gen"><div class=
 
 /* lifelines */
 const Y0=1800,Y1=2030,pc=y=>(y-Y0)/(Y1-Y0)*100;
-const L=[["Izaak Porreij",1816,null,0,1],["Magdaleena de Roo",1805,1850,1],["Pieter Porreij",1841,1879,0],["Elizabeth Manhave",1837,1933,1],["Abraham Porreij",1870,1950,0],["Maria Sara Overtveld",1879,1943,1],["Izaak Abraham Porreij",1902,1987,1],["Grietje Roeda",1905,null,1,1],["Taco Porrey",1938,2012,0],["Marco Porrey",1971,2026,0]];
+const L=[["Izaak Porreij",1816,null,0,1],["Magdaleena de Roo",1805,1850,1],["Pieter Porreij",1841,1879,0],["Elizabeth Manhave",1837,1933,1],["Abraham Porreij",1870,1950,0],["Maria Sara Overtveld",1879,1943,1],["Izaak Abraham Porreij",1902,1987,1],["Grietje Roeda",1905,2001,1],["Taco Porrey",1938,2012,0],["Marco Porrey",1971,-1,0]];
 const EV=[1845,1879,1928,1944.6];
 const ax=[1800,1850,1900,1950,2000].map(y=>`<span>${y}</span>`).join('');
-document.getElementById('tl').innerHTML=`<div class="axis">${ax}<span></span></div>`+L.map(r=>{const e=r[2]||(r[1]+45);return`<div class="row"><div class="nm">${r[0]}</div><div class="track">${EV.map(y=>`<div class="ev" style="left:${pc(y)}%"></div>`).join('')}<div class="bar ${r[3]?'p':''} ${r[4]?'open':''}" style="left:${pc(r[1])}%;width:${pc(e)-pc(r[1])}%" title="${r[1]}–${r[2]||'?'}"></div></div></div>`}).join('');
+document.getElementById('tl').innerHTML=`<div class="axis">${ax}<span></span></div>`+L.map(r=>{const NU=new Date().getFullYear(),liv=r[2]===-1,e=liv?NU:(r[2]||(r[1]+45));return`<div class="row"><div class="nm">${r[0]}</div><div class="track">${EV.map(y=>`<div class="ev" style="left:${pc(y)}%"></div>`).join('')}<div class="bar ${r[3]?'p':''} ${r[4]||liv?'open':''}" style="left:${pc(r[1])}%;width:${pc(e)-pc(r[1])}%" title="${r[1]}–${liv?'heden':(r[2]||'?')}"></div></div></div>`}).join('');
 
 /* map */
 const V=[["Retranchement",60,120,""],["Cadzand",150,90,""],["Groede",330,70,"ca. 1805, 1843"],["Breskens",470,40,""],["Zuidzande",200,210,"1870"],["Oostburg",300,250,"1902–1944, Taco 1938"],["Schoondijke",450,190,"ca. 1816–1950"]];
