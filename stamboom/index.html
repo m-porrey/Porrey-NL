@@ -450,7 +450,7 @@ DIEP.forEach((k,idx)=>{const p=P[k]; if(!p)return;
   const kindAm=-120+((k>>1)-1024)*(240/1024)+(240/1024)/2;
   const [lx,ly]=pt(R[10],kindAm),[mx,my]=pt(R[10]+6,am);
   h+=`<path d="M${lx},${ly}L${mx},${my}" fill="none" style="stroke:#8a6620;stroke-width:1.2;opacity:.55"/>`;
-  h+=`<path tabindex="0" data-k="${k}" d="${arc(R[10]+6,R11,a0,a1)}" fill="${col(k,10,p[3])}" style="stroke:#8a6620;stroke-width:1"/>`;
+  h+=`<path tabindex="0" data-k="${k}" d="${arc(R[10]+6,R11,a0,a1)}" fill="${p[3]?'hsl(152 14% 90%)':'hsl(150 18% 86%)'}" style="stroke:#8a6620;stroke-width:1"/>`;
   const rm=(R[10]+6+R11)/2,[x,y]=pt(rm,am),rot=am<0?am+90:am-90;
   const w=p[0].split(' '),kort=p[0].length>20?w[0][0]+'. '+w.slice(1).join(' '):p[0];
   h+=`<text transform="translate(${x},${y}) rotate(${rot})" text-anchor="middle" dominant-baseline="middle" font-size="11">${kort}</text>`;
