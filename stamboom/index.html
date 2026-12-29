@@ -110,6 +110,7 @@ nav.toc a:hover{color:var(--sea)}
      Je browser kan deze video niet afspelen. <a href="media/porrey-stamboom.mp4">Download hem hier.</a>
     </video>
     <figcaption>Tekeningen en animatie gemaakt voor deze bladzijde; stem via tekst-naar-spraak.</figcaption>
+<div class="filmnoot"><b>Deze film loopt achter op het onderzoek.</b> De openingssc&egrave;ne laat Michel en Abraham Por&eacute;e samen rond 1618 geboren worden in &ldquo;Marcq&rdquo;. Inmiddels staat vast dat het huwelijkscontract van 9 oktober 1659 Abraham beschrijft als <i>&deg; &agrave; Marck, 31 ans</i>: hij is dus omstreeks <b>1628</b> geboren, en het jaar 1618 hoort bij zijn broer Michel. Het dorp heet in de akte <b>Marck</b>. Ook kende de film de ouders van Abraham nog niet; die staan nu hieronder bij <a href="#frans">De Franse lijn</a>. De film wordt opnieuw gemaakt.</div>
    </figure>
   </div></section>
 
@@ -206,13 +207,14 @@ nav.toc a:hover{color:var(--sea)}
 .frl .nv{display:inline-block;margin-top:7px;font-size:12.5px;padding:2px 9px;border-radius:999px;background:var(--sea2);color:var(--sea)}
 .frl .nv.b{background:var(--lion2);color:var(--lion)}
 .frl .nv.n{background:transparent;border:1px dashed var(--lion);color:var(--lion)}
-.pk{cursor:pointer;border-bottom:1px dotted var(--lion);text-underline-offset:2px}.pk:hover{background:#f3ead9}.pk:focus{outline:2px solid var(--lion);outline-offset:2px}
+.filmnoot{margin:16px 0 0;padding:14px 16px;background:#fdf6e6;border-left:4px solid var(--lion);border-radius:0 8px 8px 0;font-size:15px;line-height:1.55}
+.ffan{margin:28px 0 34px;padding:22px 18px 16px;background:#fbfaf7;border:1px solid #e3ded3;border-radius:10px}.ffan svg{display:block;width:100%;height:auto;max-width:720px;margin:0 auto}.ffan figcaption{max-width:660px;margin:14px auto 0;font-size:15px;line-height:1.5;color:var(--mute)}.ffan [data-k]{cursor:pointer}.ffan [data-k]:hover{opacity:.82}.pk{cursor:pointer;border-bottom:1px dotted var(--lion);text-underline-offset:2px}.pk:hover{background:#f3ead9}.pk:focus{outline:2px solid var(--lion);outline-offset:2px}
 </style>
 <section id="frans"><div class="w">
  <h2>De Franse lijn, stap voor stap</h2>
  <p>Hier gaat de stamlijn het verst terug, en hier is het ook het beste te zien waarop zij rust. Elke stap hieronder is een generatie, met het stuk waaruit de verbinding met de generatie erb&oacute;ven volgt. Onderaan staat waar wij gestopt zijn, en waarom.</p>
- <ol class="frl" id="frl"></ol>
-<p class="zij" id="zij"></p>
+ <figure class="ffan"><svg id="franfan" viewBox="-425 -425 850 700" role="img" aria-label="Deelwaaier van de Franse lijn, van Isaac Poreij terug tot Lievin Por&eacute;e"></svg><figcaption>Dezelfde waaier als boven, maar ingezoomd op dit stuk. In het midden staat <b>Isaac Poreij</b>, de laatste voorouder van wie de band met zijn ouders nog met een akte uit Zeeland vastligt. De gouden streepjeslijn er vlak omheen is de breuk: alles daarbuiten rust op de Franse contracten. Klik op een vak voor de persoonskaart.</figcaption></figure>
+<ol class="frl" id="frl"></ol>
 </div></section>
 
 <style>
@@ -512,7 +514,7 @@ const arc=(r0,r1,a0,a1)=>{const[x0,y0]=pt(r1,a0),[x1,y1]=pt(r1,a1),[x2,y2]=pt(r0
 const col=(k,g,v)=>{const pat=k<3*2**(GEN(k)-2);return pat?`hsl(152 ${34-g*2}% ${30+g*6}%)`:`hsl(40 ${55-g*2}% ${52+g*4}%)`};
 let h='<defs><pattern id="arcering" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" style="stroke:#14212b;stroke-width:2.4;opacity:.42"/></pattern></defs>';
 h+=`<circle r="${R[0]}" fill="#14212b" data-k="1" style="cursor:pointer"/><text text-anchor="middle" y="-4" style="fill:#fff;font-weight:600;font-size:17px">Marco</text><text text-anchor="middle" y="16" style="fill:#c9d6df;font-size:13px">1971</text>`;
-for(let g=1;g<=9;g++){const n=2**g,sp=240/n;for(let i=0;i<n;i++){const k=n+i,p=P[k],a0=-120+i*sp,a1=a0+sp,am=(a0+a1)/2;
+for(let g=1;g<=10;g++){const n=2**g,sp=240/n;for(let i=0;i<n;i++){const k=n+i,p=P[k],a0=-120+i*sp,a1=a0+sp,am=(a0+a1)/2;
  if(!p){if(g<=5)h+=`<path d="${arc(R[g-1],R[g],a0,a1)}" fill="none" style="stroke:#d5dde3;stroke-dasharray:4 4;cursor:default"/>`;continue}
  h+=`<path tabindex="0" data-k="${k}" d="${arc(R[g-1],R[g],a0,a1)}" fill="${col(k,g,p[3])}"/>`; if(!p[3])h+=`<path d="${arc(R[g-1],R[g],a0,a1)}" fill="url(#arcering)" style="pointer-events:none"/>`;
  if(g>=8)continue;
@@ -579,6 +581,61 @@ const FR=[
  [4096,4097,'Te Marck. Lievin was in 1659 al overleden.','De verbinding staat in het contract van 09-10-1659: <i>fils de + Lievin et Catherine Levrier</i>. Bevestigd door het contract van 29-06-1641, waarin hun dochter Jeanne <i>fille de L&eacute;vin</i> heet.','bewerking','uit een bewerking van het contract'],
  [null,null,'Pierre Por&eacute;e &times; Marie Parent, te Marck.','<b>Hier stoppen wij.</b> Dat Lievin h&uacute;n zoon was volgt alleen uit het woord <i>cousin germain</i> in een contract van 30-04-1679, en dat woord werd in deze registers ruimer gebruikt. Een aanname bovenop een bewerking is er een te veel, dus deze stap staat wel in het onderzoek maar niet in de lijn.','niet','niet opgenomen']
 ];
+/* deelwaaier van de Franse lijn: hetzelfde principe als de grote waaier, ingezoomd */
+(()=>{const el=document.getElementById('franfan'); if(!el) return;
+ const RR=[64,150,236,318,396], SPAN=240, AA=-120;
+ const gk=l=>{const g=Math.floor(Math.log2(l))+1; return 255*2**(g-1)+l};
+ /* alleen de jaartallen, anders loopt de tekst het vak uit */
+ const wrap=(t,mx)=>{const w=t.split(' '),L=[];let c='';for(const x of w){ if(!c)c=x; else if((c+' '+x).length<=mx)c+=' '+x; else {L.push(c);c=x} }if(c)L.push(c);return L};
+ const dec=t=>{const d=document.createElement('textarea'); d.innerHTML=t||''; return d.value};
+ /* alleen jaartallen, maar mét het voorbehoud: ca., vóór en na mogen niet wegvallen */
+ const jaren=t=>{t=dec(t).replace(/<[^>]+>/g,'');
+  const geb=[], ovl=[];
+  for(const d of t.split('\u00b7').map(x=>x.trim()).filter(Boolean)){
+   const y=d.match(/\d{4}/); if(!y) continue;
+   const dood=/\u2020|begraven|overleden/.test(d);
+   const q=/ca\./.test(d)?'ca. ':(/v\u00f3\u00f3r/.test(d)?'v. ':(/\bna\b/.test(d)?'na ':''));
+   (dood?ovl:geb).push((dood?'\u2020 ':'')+q+y[0]);
+  }
+  if(geb.length&&ovl.length) return geb[0]+'\u2013'+ovl[0].replace('\u2020 ','');
+  return geb[0]||ovl[0]||'';};
+
+ let hh='<defs><pattern id="arc2" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" style="stroke:#14212b;stroke-width:2.4;opacity:.42"/></pattern></defs>';
+ for(let g=1;g<=4;g++){const n=2**g, sp=SPAN/n;
+  for(let i=0;i<n;i++){
+   const l=n+i, k=gk(l), q=P[k], a0=AA+i*sp, a1=a0+sp, am=(a0+a1)/2;
+   if(!q){ if(g<=3 && P[gk(l>>1)]) hh+=`<path d="${arc(RR[g-1],RR[g],a0,a1)}" fill="none" style="stroke:#ded7c9;stroke-dasharray:4 4"/>`; continue }
+   hh+=`<path tabindex="0" data-k="${k}" d="${arc(RR[g-1],RR[g],a0,a1)}" fill="${col(k,6+g,q[3])}"/>`;
+   if(!q[3]) hh+=`<path d="${arc(RR[g-1],RR[g],a0,a1)}" fill="url(#arc2)" style="pointer-events:none"/>`;
+   const rm=(RR[g-1]+RR[g])/2, [x,y]=pt(rm,am), jr=jaren(q[1]);
+   const w=q[0].split(' ');
+   if(g<=2){ /* brede vakken: tekst gewoon horizontaal, over twee of drie regels */
+     const L=wrap(q[0], g==1?11:13).concat(jr?[jr]:[]), fz=g==1?14.5:12.5, lh=fz*1.22, y0=-(L.length-1)*lh/2;
+     hh+=`<text transform="translate(${x},${y})" text-anchor="middle" style="pointer-events:none">`
+       + L.map((t,n2)=>`<tspan x="0" y="${y0+n2*lh}" font-size="${n2==L.length-1&&jr?fz-2.5:fz}" ${n2<L.length-(jr?1:0)?'font-weight="600"':'style="opacity:.75"'}>${t}</tspan>`).join('')
+       + `</text>`;
+   } else { /* smalle vakken: tekst langs de straal naar buiten */
+     let rot=am+90; if(am>0)rot=am-90;
+     const fz=g==3?11.5:10.5;
+     const naam=q[0].length>19?w[0][0]+'. '+w.slice(1).join(' '):q[0];
+     const L=wrap(naam, g==3?10:9).concat(jr?[jr]:[]), lh=fz*1.2, y0=-(L.length-1)*lh/2;
+     hh+=`<text transform="translate(${x},${y}) rotate(${rot})" text-anchor="middle" style="pointer-events:none">`
+       + L.map((t,n2)=>`<tspan x="0" y="${y0+n2*lh}" font-size="${n2==L.length-1&&jr?fz-1.5:fz}" ${n2<L.length-(jr?1:0)?'font-weight="600"':'style="opacity:.75"'}>${t}</tspan>`).join('')
+       + `</text>`;
+   }
+  }}
+ const br=(()=>{const r=RR[0]+6,[bx,by]=pt(r,AA),[cx,cy]=pt(r,AA+SPAN);
+   return `M${bx},${by}A${r},${r} 0 1 1 ${cx},${cy}`})();
+ hh+=`<path d="${br}" fill="none" style="stroke:#8a6620;stroke-width:4;stroke-dasharray:7 5;stroke-linecap:round;pointer-events:none"/>`;
+ hh+=`<circle r="${RR[0]}" fill="#14212b" data-k="256"/>`
+   + `<text text-anchor="middle" style="pointer-events:none"><tspan x="0" y="-10" style="fill:#fff;font-weight:600;font-size:15px">Isaac Poreij</tspan>`
+   + `<tspan x="0" y="9" style="fill:#c9d6df;font-size:13px">1747&ndash;1782</tspan>`
+   + `<tspan x="0" y="27" style="fill:#93a7b3;font-size:10.5px">laatst bewezen</tspan></text>`;
+ hh+=`<text x="-385" y="225" font-size="15" style="fill:#8a6620;font-weight:700;pointer-events:none">de Franse lijn</text>`;
+ hh+=`<text x="-385" y="248" font-size="12.5" style="fill:#8a7f6b;pointer-events:none">de gouden boog is de breuk</text>`;
+ el.innerHTML=hh;
+})();
+
 document.getElementById('frl').innerHTML=FR.map(r=>{
  const m=r[0]?P[r[0]]:null, v=r[1]?P[r[1]]:null;
  const naam = m? (m[0]+(v?' &times; '+v[0]:'')) : r[2].split(',')[0];
@@ -588,14 +645,6 @@ document.getElementById('frl').innerHTML=FR.map(r=>{
       + `${m?`<p class="gr">${r[2]}</p>`:''}<p class="gr">${r[3]}</p>`
       + `<span class="nv ${kl}">${r[5]}</span></li>`;
 }).join('');
-/* voorbij diezelfde breuk liggen nog twee paren die niet tot de Franse lijn horen */
-{const zp=[[2050,2051,'de ouders van Esther van Houte'],[1026,1027,'de ouders van Marie Madeleine de Hullu']]
-  .filter(r=>P[r[0]]||P[r[1]])
-  .map(r=>{const nm=k=>P[k]?`<span class="pk" tabindex="0" data-k="${k}">${P[k][0]}</span>`:'';
-   const a=nm(r[0]),b=nm(r[1]);return a+(a&&b?' &times; ':'')+b+' ('+r[2]+')';});
- const e=document.getElementById('zij');
- if(e&&zp.length)e.innerHTML='Voorbij dezelfde breuk liggen nog '+zp.join(' en ')+'. Zij horen niet tot de Franse lijn hierboven en staan daarom niet in de waaier; hun persoonskaarten zijn er wel.';}
-
 /* map */
 const V=[["Retranchement",60,120,""],["Cadzand",150,90,""],["Groede",330,70,"ca. 1805, 1843"],["Zuidzande",200,210,"1870"],["Oostburg",300,250,"1902–1944, Taco 1938"],["Schoondijke",450,190,"ca. 1816–1950"]];
 const lk=[["Groede","Schoondijke"],["Schoondijke","Zuidzande"],["Zuidzande","Schoondijke"],["Schoondijke","Oostburg"]];
