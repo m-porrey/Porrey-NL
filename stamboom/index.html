@@ -166,6 +166,7 @@ nav.toc a:hover{color:var(--sea)}
 .axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-left:190px;border-bottom:1px solid var(--line);padding-bottom:4px}
 .row{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;height:34px}
 .row .nm{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:10px}
+.row .nm.vr{padding-left:18px;color:var(--mute)}
 .track{position:relative;height:100%}
 .bar{position:absolute;top:9px;height:16px;border-radius:8px;background:var(--seabar)}
 .bar.p{background:var(--brass)}
@@ -182,7 +183,7 @@ nav.toc a:hover{color:var(--sea)}
 </style>
 <section id="tijd"><div class="w">
  <h2>Levenslijnen naast de grote gebeurtenissen</h2>
- <p>Groen zijn de Porreij-mannen, goud hun vrouwen. De stippellijnen markeren gebeurtenissen die hun leven raakten. Een balk die vervaagt betekent dat die kant niet vaststaat: rechts een onbekend sterfjaar, links een onbekend geboortejaar. Drie mensen hebben geen van beide; van hen is getekend in welke jaren zij aantoonbaar leefden, van hun huwelijk tot de doop van hun laatste kind.</p>
+ <p>Groen zijn de Porreij-mannen, goud hun vrouwen; de namen van de vrouwen springen in, zodat de mannenlijn in één oogopslag te volgen is. De stippellijnen markeren gebeurtenissen die hun leven raakten. Een balk die vervaagt betekent dat die kant niet vaststaat: rechts een onbekend sterfjaar, links een onbekend geboortejaar. Drie mensen hebben geen van beide; van hen is getekend in welke jaren zij aantoonbaar leefden, van hun huwelijk tot de doop van hun laatste kind.</p>
  <div class="scroll"><div class="tl" id="tl" style="min-width:560px"></div></div>
  <div class="evl">
   <div><b>1685</b>Lodewijk XIV herroept het Edict van Nantes. Abraham Porée en Esther van Houte steken over naar Cadzand; in januari 1684 staat zij in Guînes nog als getuige, in 1688 laten zij daar hun dochter Marie dopen.</div>
@@ -557,7 +558,7 @@ const Y0=1650,Y1=2030,pc=y=>(y-Y0)/(Y1-Y0)*100;
 const L=[["Abraham Porée",1660,1718,0,1],["Esther van Houte",1663,1719,1],["Isaac Porée",1691,1746,0],["Marie Madeleine de Hullu",1727,1746,1,1,1],["Isaac Poreij",1765,1782,0,1,1],["Sara Kraimes",1765,1782,1,1,1],["Pieter Poreij",1770,1807,0],["Susanna Timmerman",1773,1804,1],["Isaac Poreij",1795,null,0,1],["Sara Permetier",1797,null,1,1],["Izaak Poreij",1816,null,0,1],["Magdaleena de Roo",1805,1850,1],["Pieter Poreij",1841,1879,0],["Elizabeth Manhave",1837,1933,1],["Abraham Porreij",1870,1950,0],["Maria Sara Overtveld",1879,1943,1],["Izaak Abraham Porreij",1902,1987,1],["Grietje Roeda",1905,2001,1],["Taco Porrey",1938,2012,0],["Margriet Klumpkens",1944,2022,1],["Marco Porrey",1971,-1,0]];
 const EV=[1685,1845,1879,1928,1944.6];
 const ax=[1650,1700,1750,1800,1850,1900,1950,2000].map(y=>`<span>${y}</span>`).join('');
-document.getElementById('tl').innerHTML=`<div class="axis">${ax}<span></span></div>`+L.map(r=>{const NU=new Date().getFullYear(),liv=r[2]===-1,e=liv?NU:(r[2]||(r[1]+45));return`<div class="row"><div class="nm">${r[0]}</div><div class="track">${EV.map(y=>`<div class="ev" style="left:${pc(y)}%"></div>`).join('')}<div class="bar ${r[3]?'p':''} ${r[4]||liv?'open':''} ${r[5]?'openl':''}" style="left:${pc(r[1])}%;width:${pc(e)-pc(r[1])}%" title="${r[1]}–${liv?'heden':(r[2]||'?')}"></div></div></div>`}).join('');
+document.getElementById('tl').innerHTML=`<div class="axis">${ax}<span></span></div>`+L.map(r=>{const NU=new Date().getFullYear(),liv=r[2]===-1,e=liv?NU:(r[2]||(r[1]+45));return`<div class="row"><div class="nm${r[3]?' vr':''}">${r[0]}</div><div class="track">${EV.map(y=>`<div class="ev" style="left:${pc(y)}%"></div>`).join('')}<div class="bar ${r[3]?'p':''} ${r[4]||liv?'open':''} ${r[5]?'openl':''}" style="left:${pc(r[1])}%;width:${pc(e)-pc(r[1])}%" title="${r[1]}–${liv?'heden':(r[2]||'?')}"></div></div></div>`}).join('');
 
 /* map */
 const V=[["Retranchement",60,120,""],["Cadzand",150,90,""],["Groede",330,70,"ca. 1805, 1843"],["Zuidzande",200,210,"1870"],["Oostburg",300,250,"1902–1944, Taco 1938"],["Schoondijke",450,190,"ca. 1816–1950"]];
