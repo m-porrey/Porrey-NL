@@ -30,6 +30,7 @@ a{color:var(--sea)}
 .leg{display:block;margin-top:10px;line-height:2}
 .leg i{font-style:normal;margin-right:14px;white-space:nowrap}
 .leg .sw{display:inline-block;width:13px;height:13px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+.leg .sw.arcs{background:repeating-linear-gradient(45deg,hsl(152 22% 58%) 0 3px,rgba(20,33,43,.45) 3px 5px)}
 .leg .brk{background:#fff;border:2px dashed #8a6620;box-sizing:border-box}
 .bewijs{margin:20px 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
 .bewijs img{width:100%;display:block;border-bottom:1px solid var(--line)}
@@ -83,8 +84,8 @@ a{color:var(--sea)}
   </div>
   <div id="fanbox">
    <svg id="fan" viewBox="-1000 -935 1935 1490" role="img" aria-label="Waaierdiagram met de voorouders van Marco Porreij"></svg>
-   <div class="leg"><i><span class="sw" style="background:hsl(152 22% 58%)"></span>bevestigd met een akte</i><i><span class="sw" style="background:hsl(150 18% 86%)"></span>onbevestigd</i><i><span class="sw brk"></span>ontbrekende schakel</i></div>
-   <div id="info" aria-live="polite"><b>Klik op een naam</b><small class="mo">Beweeg de muis over de waaier voor het vergrootglas.</small><small>Links in groen de vaderskant (Porreij), rechts in goud de moederskant (Klumpkens). Volle kleur: nagetrokken in de archieven. Lichte kleur: uit eigen familieonderzoek of online stambomen, nog niet bevestigd.</small></div>
+   <div class="leg"><i><span class="sw" style="background:hsl(152 22% 58%)"></span>vaderskant</i><i><span class="sw" style="background:hsl(40 43% 68%)"></span>moederskant</i><i><span class="sw arcs"></span>aanname, niet met een akte bevestigd</i><i><span class="sw brk"></span>ontbrekende schakel naar Frankrijk</i></div>
+   <div id="info" aria-live="polite"><b>Klik op een naam</b><small class="mo">Beweeg de muis over de waaier voor het vergrootglas.</small><small>Links in groen de vaderskant (Porreij), rechts in goud de moederskant (Klumpkens); naar buiten toe wordt de kleur lichter, dat is alleen de generatiediepte. Een <b>gearceerd</b> vakje is een aanname uit eigen familieonderzoek of online stambomen, niet met een akte bevestigd. De stippellijn linksonder is de ene ontbrekende schakel: die tussen Zeeuws-Vlaanderen en de hugenoten bij Calais.</small></div>
   </div>
  </div>
 </header>
@@ -486,12 +487,12 @@ const R=[60,140,215,330,445,555,660,760,806,864,922],FS=[0,17,15,14,12,11,10,8.5
 const svg=document.getElementById('fan'),ns='http://www.w3.org/2000/svg';
 const rad=a=>(a-90)*Math.PI/180,pt=(r,a)=>[r*Math.cos(rad(a)),r*Math.sin(rad(a))];
 const arc=(r0,r1,a0,a1)=>{const[x0,y0]=pt(r1,a0),[x1,y1]=pt(r1,a1),[x2,y2]=pt(r0,a1),[x3,y3]=pt(r0,a0),l=a1-a0>180?1:0;return`M${x0},${y0}A${r1},${r1} 0 ${l} 1 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${l} 0 ${x3},${y3}Z`};
-const col=(k,g,v)=>{const pat=k<3*2**(g-1);if(pat)return v?`hsl(152 ${34-g*2}% ${30+g*6}%)`:`hsl(150 18% 86%)`;return v?`hsl(40 ${55-g*2}% ${52+g*4}%)`:`hsl(42 40% 88%)`};
-let h='';
+const col=(k,g,v)=>{const pat=k<3*2**(g-1);return pat?`hsl(152 ${34-g*2}% ${30+g*6}%)`:`hsl(40 ${55-g*2}% ${52+g*4}%)`};
+let h='<defs><pattern id="arcering" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" style="stroke:#14212b;stroke-width:2.4;opacity:.42"/></pattern></defs>';
 h+=`<circle r="${R[0]}" fill="#14212b" data-k="1" style="cursor:pointer"/><text text-anchor="middle" y="-4" style="fill:#fff;font-weight:600;font-size:17px">Marco</text><text text-anchor="middle" y="16" style="fill:#c9d6df;font-size:13px">1971</text>`;
 for(let g=1;g<=10;g++){const n=2**g,sp=240/n;for(let i=0;i<n;i++){const k=n+i,p=P[k],a0=-120+i*sp,a1=a0+sp,am=(a0+a1)/2;
  if(!p){if(g<=5)h+=`<path d="${arc(R[g-1],R[g],a0,a1)}" fill="none" style="stroke:#d5dde3;stroke-dasharray:4 4;cursor:default"/>`;continue}
- h+=`<path tabindex="0" data-k="${k}" d="${arc(R[g-1],R[g],a0,a1)}" fill="${col(k,g,p[3])}" ${(!p[3]&&g>=4)?'style="stroke:#8a6620;stroke-width:3;stroke-dasharray:7 5"':''}/>`;
+ h+=`<path tabindex="0" data-k="${k}" d="${arc(R[g-1],R[g],a0,a1)}" fill="${col(k,g,p[3])}"/>`; if(!p[3])h+=`<path d="${arc(R[g-1],R[g],a0,a1)}" fill="url(#arcering)" style="pointer-events:none"/>`;
  if(g>=8)continue;
  const rm=(R[g-1]+R[g])/2,[x,y]=pt(rm,am),fs=FS[g],nm=p[0],yr=jaartal(p[1]);
  let rot,lines;
@@ -506,7 +507,7 @@ DIEP.forEach((k,idx)=>{const p=P[k]; if(!p)return;
   const kindAm=-120+((k>>1)-1024)*(240/1024)+(240/1024)/2;
   const [lx,ly]=pt(R[10],kindAm),[mx,my]=pt(R[10]+6,am);
   h+=`<path d="M${lx},${ly}L${mx},${my}" fill="none" style="stroke:#7d968a;stroke-width:1.2;opacity:.6"/>`;
-  h+=`<path tabindex="0" data-k="${k}" d="${arc(R[10]+6,R11,a0,a1)}" fill="${col(k,10,p[3])}"/>`;
+  h+=`<path tabindex="0" data-k="${k}" d="${arc(R[10]+6,R11,a0,a1)}" fill="${col(k,10,p[3])}"/>`; if(!p[3])h+=`<path d="${arc(R[10]+6,R11,a0,a1)}" fill="url(#arcering)" style="pointer-events:none"/>`;
   const rm=(R[10]+6+R11)/2,[x,y]=pt(rm,am),rot=am+90;
   const w=p[0].split(' '),kort=p[0].length>20?w[0][0]+'. '+w.slice(1).join(' '):p[0];
   h+=`<text transform="translate(${x},${y}) rotate(${rot})" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="600">${kort}</text>`;
