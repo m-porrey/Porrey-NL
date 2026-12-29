@@ -177,9 +177,10 @@ nav.toc a:hover{color:var(--sea)}
 </style>
 <section id="tijd"><div class="w">
  <h2>Levenslijnen naast de grote gebeurtenissen</h2>
- <p>Groen zijn de Porreij-mannen, goud hun vrouwen. De stippellijnen markeren gebeurtenissen die hun leven raakten.</p>
+ <p>Groen zijn de Porreij-mannen, goud hun vrouwen. De stippellijnen markeren gebeurtenissen die hun leven raakten. Een balk die naar rechts vervaagt betekent dat het sterfjaar niet vaststaat. Wie geen geboortejaar in de akten heeft, staat hier niet: dat geldt voor Isaac Poreij en Sara Kraimes en voor Marie Madeleine de Hullu.</p>
  <div class="scroll"><div class="tl" id="tl" style="min-width:560px"></div></div>
  <div class="evl">
+  <div><b>1685</b>Lodewijk XIV herroept het Edict van Nantes. Abraham Porée en Esther van Houte steken over naar Cadzand; in januari 1684 staat zij in Guînes nog als getuige, in 1688 laten zij daar hun dochter Marie dopen.</div>
   <div><b>1845</b>De aardappelziekte bereikt Nederland. In september krijgen Izaak en Magdaleena een dochter, Sara. Ze leeft twee weken.</div>
   <div><b>1879</b>Pieter sterft op zijn 37e. Zijn weduwe Elizabeth blijft met jonge kinderen achter en wordt 96.</div>
   <div><b>1928</b>Izaak Abraham, fotograaf, trouwt in Middelburg met de Friese Grietje Roeda.</div>
@@ -368,7 +369,7 @@ const P={
 29:["Francina Daniëls","° ca. 1842 Gemert","Dochter van Martinus Daniëls en Mechelina Hendriks.",1,"bhi:24fca1cd-42b1-c7b4-abed-d4475267fc69 bhi:59a4c3e0-54c6-50e5-b7e9-3b0c366814fd"],
 30:["Godefridus van de Meulenhof","° ca. 1835 Bakel en Milheeze","Ook Gerardus of Govert genoemd. Trouwde op 03-03-1862 in Bakel en Milheeze (akte 7).",1,"bhi:56d85d8f-34a8-3b94-dfae-2e3c18f195c4"],
 31:["Antonia Martens","° ca. 1835 Bakel en Milheeze · † 17-02-1891 Gemert","",1,"bhi:d5181553-e9b5-5ea3-9edb-cbab65a7f52b bhi:2b298c1c-dbf0-e84e-264c-b26aabd98fa1"],
-32:["Izaak Poreij","° 06-02-1816 Schoondijke","Geboren 06-02-1816 in Schoondijke (akte 6). Arbeider. Weduwnaar in 1850; hertrouwde op 07-06-1854 in Schoondijke met Suzanna Dubbelman. Tekende in 1879 als 'Isaac Poreeij'. In het familieboek 'bedelaar Pieter' van de Oude Menne.",1,"zar:812D9B9F-A62B-4866-A558-3B1F2B9AAECC"],
+32:["Izaak Poreij","° 06-02-1816 Schoondijke · † 1902?","Geboren 06-02-1816 in Schoondijke (akte 6). Arbeider. Driemaal getrouwd: in 1840 met Magdaleena de Roij, na haar dood in 1850 op 07-06-1854 met Suzanna Dubbelman, en op 02-06-1870 opnieuw in Schoondijke met Catharina Magdaleena Vergouwe. Tekende in 1879 als 'Isaac Poreeij'. <b>Zijn sterfdatum staat niet vast.</b> Een overlijdensakte is niet gevonden; wel staat hij op 29 januari 1902 te Groede als geregistreerde in de memories van successie (Zeeuws Archief, toegang 398, inv. 911, memorie 4/4023). Zo'n aangifte volgt op een overlijden, dus hij stierf vermoedelijk eind 1901 of begin 1902. In het familieboek 'bedelaar Pieter' van de Oude Menne.",1,"zar:812D9B9F-A62B-4866-A558-3B1F2B9AAECC"],
 64:["Isaac Poreij","° ca. 1795 Groede","Werkman. Trouwde op 02-08-1815 in Schoondijke (akte 7), 20 jaar oud.",1,"zar:EAEE3327-AD70-4514-84AC-0141D425365C"],
 65:["Sara Permetier","° 28-03-1797 Schoondijke","Werkster, 18 jaar bij haar huwelijk. Dochter van Isaac Permetier en Janna Poreij.",1,"zar:EAEE3327-AD70-4514-84AC-0141D425365C"],
 128:["Pieter Poreij","ged. 28-10-1770 Groede · † 09-06-1807 Groede","Kanonnier en kustbewaarder. Hertrouwde na 1804 met Johanna van de Plasse. Zoon van Isaac Poreij en Sara Kraimes; via hen vermoedelijk kleinzoon van Isaac Porée en Marie Madeleine de Hullu, en achterkleinzoon van de Hugenoot Abraham Porée.",1,"zar:90ED5F59-09EB-4976-A553-7B8601823E19"],
@@ -547,14 +548,14 @@ const G=[
 document.getElementById('gens').innerHTML=G.map(g=>`<div class="gen"><div class="yr"><span>${g[0]}</span></div><div class="story"><h3>${g[1]}</h3><div class="meta">${g[2]}</div>${g[3]}<div>${g[4].map(t=>`<span class="tag">${t}</span>`).join('')}</div></div></div>`).join('');
 
 /* lifelines */
-const Y0=1800,Y1=2030,pc=y=>(y-Y0)/(Y1-Y0)*100;
-const L=[["Izaak Poreij",1816,null,0,1],["Magdaleena de Roo",1805,1850,1],["Pieter Poreij",1841,1879,0],["Elizabeth Manhave",1837,1933,1],["Abraham Porreij",1870,1950,0],["Maria Sara Overtveld",1879,1943,1],["Izaak Abraham Porreij",1902,1987,1],["Grietje Roeda",1905,2001,1],["Taco Porrey",1938,2012,0],["Margriet Klumpkens",1944,2022,1],["Marco Porrey",1971,-1,0]];
-const EV=[1845,1879,1928,1944.6];
-const ax=[1800,1850,1900,1950,2000].map(y=>`<span>${y}</span>`).join('');
+const Y0=1650,Y1=2030,pc=y=>(y-Y0)/(Y1-Y0)*100;
+const L=[["Abraham Porée",1660,1718,0,1],["Esther van Houte",1663,1719,1],["Isaac Porée",1691,1746,0],["Pieter Poreij",1770,1807,0],["Susanna Timmerman",1773,1804,1],["Isaac Poreij",1795,null,0,1],["Sara Permetier",1797,null,1,1],["Izaak Poreij",1816,null,0,1],["Magdaleena de Roo",1805,1850,1],["Pieter Poreij",1841,1879,0],["Elizabeth Manhave",1837,1933,1],["Abraham Porreij",1870,1950,0],["Maria Sara Overtveld",1879,1943,1],["Izaak Abraham Porreij",1902,1987,1],["Grietje Roeda",1905,2001,1],["Taco Porrey",1938,2012,0],["Margriet Klumpkens",1944,2022,1],["Marco Porrey",1971,-1,0]];
+const EV=[1685,1845,1879,1928,1944.6];
+const ax=[1650,1700,1750,1800,1850,1900,1950,2000].map(y=>`<span>${y}</span>`).join('');
 document.getElementById('tl').innerHTML=`<div class="axis">${ax}<span></span></div>`+L.map(r=>{const NU=new Date().getFullYear(),liv=r[2]===-1,e=liv?NU:(r[2]||(r[1]+45));return`<div class="row"><div class="nm">${r[0]}</div><div class="track">${EV.map(y=>`<div class="ev" style="left:${pc(y)}%"></div>`).join('')}<div class="bar ${r[3]?'p':''} ${r[4]||liv?'open':''}" style="left:${pc(r[1])}%;width:${pc(e)-pc(r[1])}%" title="${r[1]}–${liv?'heden':(r[2]||'?')}"></div></div></div>`}).join('');
 
 /* map */
-const V=[["Retranchement",60,120,""],["Cadzand",150,90,""],["Groede",330,70,"ca. 1805, 1843"],["Breskens",470,40,""],["Zuidzande",200,210,"1870"],["Oostburg",300,250,"1902–1944, Taco 1938"],["Schoondijke",450,190,"ca. 1816–1950"]];
+const V=[["Retranchement",60,120,""],["Cadzand",150,90,""],["Groede",330,70,"ca. 1805, 1843"],["Zuidzande",200,210,"1870"],["Oostburg",300,250,"1902–1944, Taco 1938"],["Schoondijke",450,190,"ca. 1816–1950"]];
 const lk=[["Groede","Schoondijke"],["Schoondijke","Zuidzande"],["Zuidzande","Schoondijke"],["Schoondijke","Oostburg"]];
 const f=n=>V.find(v=>v[0]==n);
 let m=`<path d="M0,40 Q160,20 320,30 T640,0 L640,0 L0,0Z" fill="var(--sea)" opacity=".35"/><text x="560" y="22" class="sm" style="fill:var(--sea)">Westerschelde</text><text x="14" y="24" class="sm" style="fill:var(--sea)">Noordzee</text><text x="20" y="360" class="sm">België ↓</text>`;
