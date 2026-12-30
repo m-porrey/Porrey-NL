@@ -274,7 +274,10 @@ nav.toc a:hover{color:var(--sea)}
 
 <style>
 #naam{background:var(--sea);color:#fff}
-#naam .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+/* 30-12-2026: stond in twee kolommen, maar de linker is vier keer zo lang als de rechter,   zodat er een groot leeg vlak ontstond. Nu onder elkaar, met de regellengte beperkt zodat   de tekst over de volle paginabreedte leesbaar blijft. */
+#naam .two{display:block}
+#naam .two>div{max-width:760px}
+#naam .two>div+div{margin-top:40px;padding-top:34px;border-top:1px solid rgba(255,255,255,.18)}
 #naam p{color:#b9c6be}
 #naam h2::before{background:#c49a3e}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
