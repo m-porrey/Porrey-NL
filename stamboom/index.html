@@ -60,10 +60,10 @@ a{color:var(--sea)}
 #fanbox{background:#fff;border-radius:20px;padding:10px;color:#14212b}
 #fan{width:100%;height:auto;display:block}
 #fan path{cursor:pointer;stroke:#fff;stroke-width:1.5}
-#fan path:hover,#fan path.on{filter:brightness(.88)}
+#fan path:hover,#fan path.on,#franfan path:hover,#franfan path.on{filter:brightness(.88)}
 #fan path:focus{outline:none;stroke:#14212b;stroke-width:3}
 #fan text{pointer-events:none;fill:#16201b;font-family:Archivo,sans-serif}
-#info{min-height:96px;margin-top:8px;padding:12px 14px;border-radius:10px;background:#f1f5f8;font-size:15px}
+#info,#finfo{min-height:96px;margin-top:8px;padding:12px 14px;border-radius:10px;background:#f1f5f8;font-size:15px}
 #info b{font:600 19px Archivo,"Arial Narrow",sans-serif;display:block}
 #info small{color:#5b6b77}
 .cap{font-size:13px;color:#5b6b77;margin:6px 4px 0}
@@ -215,7 +215,7 @@ nav.toc a:hover{color:var(--sea)}
 <section id="frans"><div class="w">
  <h2>De Franse lijn, stap voor stap</h2>
  <p>Hier gaat de stamlijn het verst terug, en hier is het ook het beste te zien waarop zij rust. Elke stap hieronder is een generatie, met het stuk waaruit de verbinding met de generatie erb&oacute;ven volgt. Onderaan staat waar wij gestopt zijn, en waarom.</p>
- <figure class="ffan"><svg id="franfan" viewBox="-425 -425 850 700" role="img" aria-label="Deelwaaier van de Franse lijn, van Isaac Poreij terug tot Lievin Por&eacute;e"></svg><figcaption>Dezelfde waaier als boven, maar ingezoomd op dit stuk. In het midden staat <b>Isaac Poreij</b>, de laatste voorouder van wie de band met zijn ouders nog met een akte uit Zeeland vastligt. De gouden streepjeslijn er vlak omheen is de breuk: alles daarbuiten rust op de Franse contracten. Klik op een vak voor de persoonskaart.</figcaption></figure>
+ <figure class="ffan"><svg id="franfan" viewBox="-425 -425 850 700" role="img" aria-label="Deelwaaier van de Franse lijn, van Isaac Poreij terug tot Lievin Por&eacute;e"></svg><figcaption>Dezelfde waaier als boven, maar ingezoomd op dit stuk. In het midden staat <b>Isaac Poreij</b>, de laatste voorouder van wie de band met zijn ouders nog met een akte uit Zeeland vastligt. De gouden streepjeslijn er vlak omheen is de breuk: alles daarbuiten rust op de Franse contracten. Klik op een vak voor de persoonskaart; die verschijnt hieronder, zodat je niet naar boven hoeft.</figcaption><div id="finfo" aria-live="polite"><b>Klik op een vak in deze waaier</b><small>De gegevens van die persoon komen hier te staan.</small></div></figure>
 <ol class="frl" id="frl"></ol>
 <h3 class="clanh">De Por&eacute;es van Marck en Coulogne</h3>
 <p>Onze lijn is niet de enige. Uit de notari&euml;le huwelijkscontracten van het Calaisis komt een hele kring Por&eacute;es tevoorschijn, in dezelfde drie dorpen en in dezelfde jaren. Zij staan hier omdat zij de omgeving van Lievin tekenen, en omdat een van hen op een dag de sleutel kan blijken. Van al deze contracten hebben wij een bewerking en niet de akte zelf.</p>
@@ -570,8 +570,11 @@ svg.innerHTML=`<g id="fanroot">${h}</g>`+
  svg.addEventListener('mousemove',e=>{const m=svg.getScreenCTM();if(!m)return;const pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;
   const q=pt.matrixTransform(m.inverse());qx=q.x;qy=q.y;if(!raf)raf=requestAnimationFrame(draw)});
  svg.addEventListener('mouseleave',()=>{lens.style.display='none'});})();
-const info=document.getElementById('info');
-const show=e=>{const t=e.target.closest('[data-k]');if(!t)return;const k=+t.dataset.k,p=P[k];if(!p)return;svg.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));if(svg.contains(t))t.classList.add('on');else info.scrollIntoView({behavior:'smooth',block:'center'});
+const ffsvg=document.getElementById('franfan');const finfo=document.getElementById('finfo');
+const show=e=>{const t=e.target.closest('[data-k]');if(!t)return;const k=+t.dataset.k,p=P[k];if(!p)return;svg.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));if(ffsvg)ffsvg.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));
+ /* 30-12-2026: de deelwaaier had geen eigen vak, dus sprong de pagina terug naar de grote waaier bovenaan. Nu schrijft elke waaier in het vak dat eronder staat. */
+ const inFF=ffsvg&&ffsvg.contains(t);const info=inFF?finfo:document.getElementById('info');
+ if(svg.contains(t)||inFF)t.classList.add('on');else info.scrollIntoView({behavior:'smooth',block:'center'});
  const g=Math.floor(Math.log2(k)),rel=['Marco','ouder','grootouder','overgrootouder','betovergrootouder','oudouder','oudgrootouder','oudovergrootouder','oudbetovergrootouder','stamouder','stamgrootouder'][g]||'voorouder';
  info.innerHTML=`<b>${p[0]}</b>${p[1]?p[1]+'<br>':''}${p[2]?p[2]+'<br>':''}<small>${rel} · ${k==1?'':(k<3*2**(g-1)?'vaderskant':'moederskant')+' · '}${p[3]?'nagetrokken in de archieven':'uit eigen of online stamboom, niet nagetrokken'}</small>${p[4]?`<div class="akten"><b>Akten</b><ul>${p[4].split(' ').filter(x=>SMAP[x]).map(x=>SMAP[x][1]?`<li><a href="${SMAP[x][1]}" target="_blank" rel="noopener">${SMAP[x][0]}</a></li>`:`<li>${SMAP[x][0]}</li>`).join('')}</ul></div>`:''}`};
 document.addEventListener('click',show);document.addEventListener('keydown',e=>{if((e.key=='Enter'||e.key==' ')&&e.target.closest&&e.target.closest('[data-k]')){e.preventDefault();show(e)}});
