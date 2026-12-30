@@ -504,6 +504,10 @@ const P={
 240:["Theodorus van de Meulenhof","","Afgeleid uit het patroniem: zijn zoon heet in de doopboeken van Bakel en Milheeze, 1756–1765, Godefridus Theodori van de Meulenhof. Twee broers, Johannes en Petrus Theodori, treden daar als getuige op.",0,"bhi:56d85d8f-34a8-3b94-dfae-2e3c18f195c4"],
 278:["Adriaan van Overbeke","","Genoemd in de overlijdensakte van zijn dochter Sara, Groede 1805.",1,"zar:1AEFF7B5-DB0F-4A24-9703-BE818B6E68A2"],279:["Willemina van de Walle","","Genoemd in de overlijdensakte van haar dochter Sara, Groede 1805.",1,"zar:1AEFF7B5-DB0F-4A24-9703-BE818B6E68A2"],
 314:["Gilles Slok","","Genoemd in de overlijdensakte van zijn dochter Madalène, Cadzand 1813 — een akte in het Frans, uit de inlijving bij Frankrijk.",1,"zar:D21E5B35-DC11-44D8-8440-149594F902BB"],315:["Suzanne de Smit","","Genoemd in de overlijdensakte van haar dochter Madalène, Cadzand 1813.",1,"zar:D21E5B35-DC11-44D8-8440-149594F902BB"]};
+/* 30-12-2026: 262/263 zijn dezelfde personen als 256/257 (bloedverwant huwelijk, de waaier toont hen twee keer).
+   Hier vastgelegd zodat zowel de teller op deze pagina als gedcom.js uit dezelfde bron put.
+   Let op: 166 en 338 heten allebei Johannes Pieters maar zijn NIET dezelfde man; zie de kaart van 338. */
+const DUP={262:256,263:257};
 
 /* tellingen: rechtstreeks uit P, zodat zij nooit achterlopen op de gegevens */
 const GEN=k=>Math.floor(Math.log2(k))+1;
@@ -515,7 +519,7 @@ const BREUK=new Set([512,513]);   /* de enige onbewezen schakel: Isaac Poreij na
   const zet=(id,v)=>{const e=document.getElementById(id);if(e)e.textContent=v;};
   zet('stBew',diep);
   zet('stBeeld',Math.max(...Object.keys(P).map(k=>GEN(+k))));
-  zet('stAantal',Object.keys(P).length-1);
+  zet('stAantal',Object.keys(P).length-1-Object.keys(DUP).length);
   zet('stOudste',jaren.length?Math.min(...jaren):'—');
 })();
 
