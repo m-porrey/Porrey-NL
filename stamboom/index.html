@@ -314,7 +314,10 @@ nav.toc a:hover{color:var(--sea)}
 #boek .st{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:start;border-left:4px solid var(--sea);padding:6px 0 6px 14px}
 #boek .st.gap{border-left:4px dashed var(--lion)}
 #boek .st b{font:700 19px Archivo,"Arial Narrow",sans-serif;color:var(--sea)}
-#boek .ok{font-size:13px;color:var(--mute)}
+/* 30-12-2026, op aanwijzing van Marco: de namen in de lopende tekst waren te zwaar,
+   en de kleine toelichtingen liepen zonder afbakening door de tekst heen. */
+#boek .st>div b{font-weight:600;font-style:italic}
+#boek .ok{font-size:13px;color:var(--mute);background:var(--sea2);border:1px solid var(--line);border-radius:7px;padding:10px 13px;margin-top:12px}
 </style>
 <section id="boek"><div class="w">
  <h2>Het familieboek van tante Bet</h2>
