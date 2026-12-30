@@ -64,6 +64,7 @@ a{color:var(--sea)}
 #fan path:focus{outline:none;stroke:#14212b;stroke-width:3}
 #fan text{pointer-events:none;fill:#16201b;font-family:Archivo,sans-serif}
 #info,#finfo{min-height:96px;margin-top:8px;padding:12px 14px;border-radius:10px;background:#f1f5f8;font-size:15px}
+.pknaam{font-size:20px;font-weight:700;line-height:1.2;margin:0 0 1px}.pkdat{font-size:14.5px;font-weight:600;opacity:.8;margin:0 0 .6em}.pktxt{margin:0 0 .5em}#info small,#finfo small{display:block;margin-top:.1em}
 #info b{font:600 19px Archivo,"Arial Narrow",sans-serif;display:block}
 #info small{color:#5b6b77}
 .cap{font-size:13px;color:#5b6b77;margin:6px 4px 0}
@@ -576,7 +577,7 @@ const show=e=>{const t=e.target.closest('[data-k]');if(!t)return;const k=+t.data
  const inFF=ffsvg&&ffsvg.contains(t);const info=inFF?finfo:document.getElementById('info');
  if(svg.contains(t)||inFF)t.classList.add('on');else info.scrollIntoView({behavior:'smooth',block:'center'});
  const g=Math.floor(Math.log2(k)),rel=['Marco','ouder','grootouder','overgrootouder','betovergrootouder','oudouder','oudgrootouder','oudovergrootouder','oudbetovergrootouder','stamouder','stamgrootouder'][g]||'voorouder';
- info.innerHTML=`<b>${p[0]}</b>${p[1]?p[1]+'<br>':''}${p[2]?p[2]+'<br>':''}<small>${rel} · ${k==1?'':(k<3*2**(g-1)?'vaderskant':'moederskant')+' · '}${p[3]?'nagetrokken in de archieven':'uit eigen of online stamboom, niet nagetrokken'}</small>${p[4]?`<div class="akten"><b>Akten</b><ul>${p[4].split(' ').filter(x=>SMAP[x]).map(x=>SMAP[x][1]?`<li><a href="${SMAP[x][1]}" target="_blank" rel="noopener">${SMAP[x][0]}</a></li>`:`<li>${SMAP[x][0]}</li>`).join('')}</ul></div>`:''}`};
+ info.innerHTML=`<div class="pknaam">${p[0]}</div>${p[1]?`<div class="pkdat">${p[1]}</div>`:''}${p[2]?`<div class="pktxt">${p[2]}</div>`:''}<small>${rel} · ${k==1?'':(k<3*2**(g-1)?'vaderskant':'moederskant')+' · '}${p[3]?'nagetrokken in de archieven':'uit eigen of online stamboom, niet nagetrokken'}</small>${p[4]?`<div class="akten"><b>Akten</b><ul>${p[4].split(' ').filter(x=>SMAP[x]).map(x=>SMAP[x][1]?`<li><a href="${SMAP[x][1]}" target="_blank" rel="noopener">${SMAP[x][0]}</a></li>`:`<li>${SMAP[x][0]}</li>`).join('')}</ul></div>`:''}`};
 document.addEventListener('click',show);document.addEventListener('keydown',e=>{if((e.key=='Enter'||e.key==' ')&&e.target.closest&&e.target.closest('[data-k]')){e.preventDefault();show(e)}});
 
 /* generations */
