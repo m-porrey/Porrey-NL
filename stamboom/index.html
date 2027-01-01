@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f2f3f0,#0d1411);--ink:light-dark(#16201b,#e9ede9);--mute:light-dark(#5d6862,#9aa69f);--sea:light-dark(#1a3a2d,#1d3a2d);--seabar:light-dark(#3f8762,#5aa37e);--sea2:light-dark(#e4ebe6,#1b2621);--lion:light-dark(#8a6620,#d6af5c);--lion2:light-dark(#f5eedd,#2a2518);--line:light-dark(#dde1db,#25322b);--card:light-dark(#ffffff,#141d19);--brass:light-dark(#c49a3e,#d6af5c)}
+:root{color-scheme:light dark;--bg:light-dark(#f2f3f0,#0d1411);--ink:light-dark(#16201b,#e9ede9);--mute:light-dark(#5d6862,#9aa69f);--sea:light-dark(#1a3a2d,#1d3a2d);--seaink:light-dark(#1a3a2d,#8fcfac);--seabar:light-dark(#3f8762,#5aa37e);--sea2:light-dark(#e4ebe6,#1b2621);--lion:light-dark(#8a6620,#d6af5c);--lion2:light-dark(#f5eedd,#2a2518);--line:light-dark(#dde1db,#25322b);--card:light-dark(#ffffff,#141d19);--brass:light-dark(#c49a3e,#d6af5c)}
 :root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
@@ -22,7 +22,7 @@ h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
 .w{max-width:1240px;margin:0 auto;padding:0 20px}
 section{padding:56px 0}
 p{max-width:none}
-a{color:var(--sea)}
+a{color:var(--seaink)}
 .scroll{overflow-x:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .mo{display:none}
@@ -37,7 +37,7 @@ a{color:var(--sea)}
 .bewijs figcaption{padding:13px 17px;font-size:14px;line-height:1.65;color:#4a5a52}
 .bewijs figcaption b{color:#14212b}
 #film{margin:30px 0 6px}
-#film h2{font-size:30px;color:var(--sea);margin:0 0 8px}
+#film h2{font-size:30px;color:var(--seaink);margin:0 0 8px}
 #film p{max-width:70ch;color:var(--mute);margin:0 0 16px}
 .filmfig{margin:0}
 .filmfig video{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#000;display:block}
@@ -61,7 +61,7 @@ a{color:var(--sea)}
 #fan{width:100%;height:auto;display:block}
 #fan path{cursor:pointer;stroke:#fff;stroke-width:1.5}
 #fan path:hover,#fan path.on,#franfan path:hover,#franfan path.on{filter:brightness(.88)}
-#fan path:focus{outline:none;stroke:#14212b;stroke-width:3}
+#fan path:focus{outline:3px solid #14212b;outline-offset:1px;stroke:#fff;stroke-width:3}
 #fan text{pointer-events:none;fill:#16201b;font-family:Archivo,sans-serif}
 #info,#finfo{min-height:96px;margin-top:8px;padding:12px 14px;border-radius:10px;background:#f1f5f8;font-size:15px}
 .pknaam{font-size:20px;font-weight:700;line-height:1.2;margin:0 0 1px}.pkdat{font-size:14.5px;font-weight:600;opacity:.8;margin:0 0 .6em}.pktxt{margin:0 0 .5em}#info small,#finfo small{display:block;margin-top:.1em}
@@ -97,7 +97,7 @@ a{color:var(--sea)}
 nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav.toc .w{display:flex;gap:22px;overflow-x:auto;padding-block:12px;font-size:15px}
 nav.toc a{flex:none;text-decoration:none;color:var(--ink);font-weight:500}
-nav.toc a:hover{color:var(--sea)}
+nav.toc a:hover{color:var(--seaink)}
 @media(max-width:900px){nav.toc{position:static}}
 </style>
 <nav class="toc"><div class="w"><a href="#lijn">De stamlijn</a><a href="#fotos">Foto's</a><a href="#tijd">Levenslijnen</a><a href="#frans">De Franse lijn</a><a href="#kaart">Waar ze woonden</a><a href="#vlaams">De Vlaamse laag</a> <a href="#naam">De naam</a><a href="#boek">Het familieboek</a><a href="#moeder">Moederskant</a><a href="#sporen">Open vragen</a><a href="#bronnen">Bronnen</a></div></nav>
@@ -206,7 +206,7 @@ nav.toc a:hover{color:var(--sea)}
 .frl h3{margin:0;font-size:20px}
 .frl .jr{font:500 12px "IBM Plex Mono",monospace;color:var(--mute);letter-spacing:.06em}
 .frl .gr{margin:6px 0 0;font-size:15px}
-.frl .nv{display:inline-block;margin-top:7px;font-size:12.5px;padding:2px 9px;border-radius:999px;background:var(--sea2);color:var(--sea)}
+.frl .nv{display:inline-block;margin-top:7px;font-size:12.5px;padding:2px 9px;border-radius:999px;background:var(--sea2);color:var(--seaink)}
 .frl .nv.b{background:var(--lion2);color:var(--lion)}
 .frl .nv.n{background:transparent;border:1px dashed var(--lion);color:var(--lion)}
 .filmnoot{margin:4px 0 18px;padding:14px 16px;background:#fdf6e6;border-left:4px solid var(--lion);border-radius:0 8px 8px 0;font-size:15px;line-height:1.55}
@@ -250,7 +250,7 @@ nav.toc a:hover{color:var(--sea)}
 #map .yr{font:500 11px "IBM Plex Mono",monospace;fill:var(--lion);paint-order:stroke;stroke:var(--sea2);stroke-width:4px;stroke-linejoin:round}
 .pl{list-style:none;padding:0;margin:0}
 .pl li{padding:8px 0;border-bottom:1px solid var(--line)}
-.pl b{color:var(--sea)}
+.pl b{color:var(--seaink)}
 @media(max-width:860px){.kgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="kaart"><div class="w">
@@ -313,7 +313,7 @@ nav.toc a:hover{color:var(--sea)}
 #boek .steps{display:grid;gap:10px;margin-top:16px;max-width:820px}
 #boek .st{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:start;border-left:4px solid var(--sea);padding:6px 0 6px 14px}
 #boek .st.gap{border-left:4px dashed var(--lion)}
-#boek .st b{font:700 19px Archivo,"Arial Narrow",sans-serif;color:var(--sea)}
+#boek .st b{font:700 19px Archivo,"Arial Narrow",sans-serif;color:var(--seaink)}
 /* 30-12-2026, op aanwijzing van Marco: de namen in de lopende tekst waren te zwaar,
    en de kleine toelichtingen liepen zonder afbakening door de tekst heen. */
 #boek .st>div b{font-weight:600;font-style:italic}
@@ -360,7 +360,7 @@ nav.toc a:hover{color:var(--sea)}
 #sporen{background:var(--card)}
 .todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
 .todo div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}
-.todo b{display:block;color:var(--sea);margin-bottom:4px}
+.todo b{display:block;color:var(--seaink);margin-bottom:4px}
 </style>
 <section id="sporen"><div class="w">
  <h2>Open vragen</h2>
