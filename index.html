@@ -359,7 +359,7 @@ a.r-name:hover{color:var(--brass-ink);text-decoration:underline;text-decoration-
   </main>
 
   <footer>
-    <span>© 2026 Marco Porrey</span>
+    <span>© <span id="jaar">2027</span> Marco Porrey</span>
     <span>porrey.nl</span>
   </footer>
 </div>
@@ -382,7 +382,7 @@ a.r-name:hover{color:var(--brass-ink);text-decoration:underline;text-decoration-
         <div class="bike-text"><h3>Suzuki RF900R</h3><p data-i18n="rf.p">Sporttourer uit de jaren negentig met een viercilinder van 937 cc. Snel, comfortabel en in het rood.</p></div>
       </article>
       <article class="bike bike-silver">
-        <div class="bike-photo"><span class="model">K100</span><img src="img/k100.webp" alt="Getekende BMW K100 scrambler, naar de ombouw van Vintage Steele" width="900" height="794"><span class="badge" data-i18n="k.badge">Project</span><span class="ph" data-i18n="m.photo">Naar: Vintage Steele</span></div>
+        <div class="bike-photo"><span class="model">K100</span><img src="img/k100.webp" alt="Getekende BMW K100 scrambler, naar de ombouw van Vintage Steele" width="900" height="794"><span class="badge" data-i18n="k.badge">Project</span><span class="ph" data-i18n="m.photo">Tekening, naar Vintage Steele</span></div>
         <div class="bike-text"><h3>BMW K100</h3><p data-i18n="k.p">De "vliegende baksteen": een liggende viercilinder van bijna 1000 cc. Mijn volgende ombouwproject.</p></div>
       </article>
     </div>
@@ -447,7 +447,7 @@ const T = {
     "m.title": "My motorcycles",
     "m.close": "Close",
     "m.intro": "Three bikes, each with its own character. One of them is about to get a makeover.",
-    "m.photo": "After: Vintage Steele",
+    "m.photo": "Drawing, after Vintage Steele",
     "cb1.p": "Compact 400 cc four-cylinder from the late eighties that loves to rev high. In blue.",
     "rf.p": "Nineties sports tourer with a 937 cc four-cylinder. Fast, comfortable and red.",
     "k.badge": "Project",
@@ -507,7 +507,7 @@ const T = {
     "m.title": "Meine Motorräder",
     "m.close": "Schließen",
     "m.intro": "Drei Motorräder, jedes mit eigenem Charakter. Eines davon kommt bald unter den Schraubenschlüssel.",
-    "m.photo": "Nach: Vintage Steele",
+    "m.photo": "Zeichnung, nach Vintage Steele",
     "cb1.p": "Kompakter 400-cm³-Vierzylinder aus den späten Achtzigern, der am liebsten hoch dreht. In Blau.",
     "rf.p": "Sporttourer aus den Neunzigern mit 937-cm³-Vierzylinder. Schnell, komfortabel und in Rot.",
     "k.badge": "Projekt",
@@ -567,7 +567,7 @@ const T = {
     "m.title": "Mes motos",
     "m.close": "Fermer",
     "m.intro": "Trois motos, chacune avec son caractère. L'une d'elles va bientôt passer à l'atelier.",
-    "m.photo": "D'après : Vintage Steele",
+    "m.photo": "Dessin, d'après Vintage Steele",
     "cb1.p": "Compacte quatre-cylindres de 400 cm³ de la fin des années 80, qui adore monter dans les tours. En bleu.",
     "rf.p": "Sportive-GT des années 90 avec un quatre-cylindres de 937 cm³. Rapide, confortable et rouge.",
     "k.badge": "Projet",
@@ -678,5 +678,6 @@ form.addEventListener("submit", async function (e) {
   btn.disabled = false;
 });
 </script>
+<script>(()=>{const j=document.getElementById("jaar");if(j)j.textContent=new Date().getFullYear();})();</script>
 </body>
 </html>
