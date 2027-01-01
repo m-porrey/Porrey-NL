@@ -211,7 +211,7 @@ nav.toc a:hover{color:var(--seaink)}
 .frl .nv.n{background:transparent;border:1px dashed var(--lion);color:var(--lion)}
 .filmnoot{margin:4px 0 18px;padding:14px 16px;background:#fdf6e6;border-left:4px solid var(--lion);border-radius:0 8px 8px 0;font-size:15px;line-height:1.55}
 .clanh{margin:34px 0 8px;font-size:21px}.clan{margin:0 0 18px;padding-left:20px}.clan li{margin:7px 0;line-height:1.55}
-.ffan{margin:28px 0 34px;padding:22px 18px 16px;background:#fbfaf7;border:1px solid #e3ded3;border-radius:10px}.ffan svg{display:block;width:100%;height:auto;max-width:720px;margin:0 auto}.ffan figcaption{max-width:660px;margin:14px auto 0;font-size:15px;line-height:1.5;color:var(--mute)}.ffan [data-k]{cursor:pointer}.ffan [data-k]:hover{opacity:.82}.pk{cursor:pointer;border-bottom:1px dotted var(--lion);text-underline-offset:2px}.pk:hover{background:#f3ead9}.pk:focus{outline:2px solid var(--lion);outline-offset:2px}
+.ffan{margin:28px 0 34px;padding:22px 18px 16px;background:#fbfaf7;border:1px solid #e3ded3;border-radius:10px}.ffan svg{display:block;width:100%;height:auto;max-width:720px;margin:0 auto}.ffan figcaption{max-width:660px;margin:14px auto 0;font-size:15px;line-height:1.5;color:var(--mute)}.ffan [data-k]{cursor:pointer}.ffan [data-k]:hover{opacity:.82}.pk{cursor:pointer;display:inline-block;padding:4px 2px;min-height:24px;border-bottom:1px dotted var(--lion);text-underline-offset:2px}.pk:hover{background:#f3ead9}.pk:focus{outline:2px solid var(--lion);outline-offset:2px}
 </style>
 <section id="frans"><div class="w">
  <h2>De Franse lijn, stap voor stap</h2>
@@ -379,7 +379,7 @@ nav.toc a:hover{color:var(--seaink)}
 #bronnen ol{font-size:14px;padding-left:20px}
 #bronnen li{margin-bottom:6px}
 </style>
-<section id="bronnen"><div class="w">
+<style>#namen{background:var(--card)}#namen .gr{margin:0 0 14px}#namen .gr h3{font:600 15px Archivo,"Arial Narrow",sans-serif;color:var(--seaink);margin:0 0 4px}#namen .rij{display:flex;flex-wrap:wrap;gap:2px 14px}#namen .pk{font-size:15px;line-height:1.5}#namen .pk.los{border-bottom-style:dashed;opacity:.85}#namen p.cap{margin-bottom:14px}</style><section id="namen"><div class="w"><h2>Alle personen</h2><p class="cap" style="color:var(--mute)">Dezelfde kaarten als in de waaier, maar als lijst. Handig op een telefoon, waar de buitenste ringen te klein zijn om aan te tikken. Tik of klik op een naam; de kaart verschijnt bovenaan bij de waaier. Een naam met een <b>streepjeslijn</b> eronder is een aanname die niet met een akte is bevestigd.</p><div id="namenlijst"></div></div></section><section id="bronnen"><div class="w">
  <h2>Bronnen</h2>
  <p class="cap" style="color:var(--mute)">Akten van het Zeeuws Archief, Tresoar, Historisch Centrum Limburg, BHIC en het Rijksarchief België, geraadpleegd via Open Archieven. De jongste generaties en de oudste delen van de moederskant komen uit eigen familieonderzoek.</p>
  <ol id="src"></ol>
@@ -738,6 +738,9 @@ const SURL=s=>!s[1]||s[1]=='zar:'?'':s[1].startsWith('http')?s[1]:s[1].startsWit
 const SMAP={}; S2.forEach(s=>{if(s[1]&&s[1]!='zar:')SMAP[s[1]]=[s[0].split(' — ')[0].split(' (')[0],SURL(s)];});
 document.getElementById('src').innerHTML=S2.map(s=>!s[1]?`<li>${s[0]}</li>`:s[1]=='zar:'?`<li>${s[0]} (eigen onderzoek)</li>`:s[1].startsWith('http')?`<li><a href="${s[1]}">${s[0]}</a></li>`:s[1].startsWith('fs:')?`<li><a href="https://www.familysearch.org/ark:/61903/3:1:${s[1].slice(3)}">${s[0]}</a></li>`:OA(s[1])?`<li><a href="https://www.openarchieven.nl/${s[1]}">${s[0]}</a></li>`:`<li>${s[0]}</li>`).join('')+`<li><a href="https://liberationroute.com/pois/1060">Liberation Route: Oostburg, verwoesting en wederopbouw (bombardement 11-10-1944)</a></li><li><a href="https://en.wikipedia.org/wiki/Cadzand">Wikipedia: Cadzand (Hugenotenvluchtelingen na 1685)</a></li><li><a href="https://en.wikipedia.org/wiki/Schoondijke">Wikipedia: Schoondijke (inwonertal 1840, oorlogsschade 1944)</a></li><li>Stamboom moederskant vóór ca. 1780: eigen familieonderzoek, nog niet nagetrokken</li><li>Friese generaties vóór 1800: online stambomen (WeRelate, HVNF), nog niet nagetrokken</li>`;
 }
+
+/* 01-01-2027: namenlijst als tweede weg naar elke kaart, vooral voor de telefoon. show() vangt klikken buiten de waaiers al op en scrolt het paneel in beeld. */
+(()=>{const h=document.getElementById('namenlijst');if(!h)return;const L=['Marco','Ouders','Grootouders','Overgrootouders','Betovergrootouders','Oudouders','Oudgrootouders','Oudovergrootouders','Oudbetovergrootouders','Stamouders','Stamgrootouders'];const per={};Object.keys(P).forEach(k=>{const n=+k;const g=Math.floor(Math.log2(n));(per[g]=per[g]||[]).push(n)});let out='';Object.keys(per).map(Number).sort((a,b)=>a-b).forEach(g=>{const rij=per[g].sort((a,b)=>a-b).map(n=>{const q=P[n];return '<span class="pk'+(q[3]?'':' los')+'" data-k="'+n+'" tabindex="0" role="button">'+q[0]+'</span>'}).join('');out+='<div class="gr"><h3>'+(L[g]||('Generatie '+(g+1)))+' <span style="font-weight:400;opacity:.6">('+per[g].length+')</span></h3><div class="rij">'+rij+'</div></div>'});h.innerHTML=out;})();
 </script>
 </body>
 </html>
